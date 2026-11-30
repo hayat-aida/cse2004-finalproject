@@ -1,0 +1,51 @@
+### PAGE 45
+BREAK DOWN OF HARARI GRAMMAR
+Recapitulation of Negatives in present and past
+Present Past
+akha/ weqti አኸ ወቅቲ ሑሉፍ ዛየወቅቲ
+1 etegablumekh ኤትገበሉሜኽ altegebulkhum አልቲጌበልኹም
+nelemdumena ኒለምዱሜና allemed khum አልለመድኹም
+2 titgeblumekh ቲትጌበሉሜኽ allegebel shirm አልቲጌበልሺም
+tileemedumesh ቲለምዱሜሸ alemedkhim አልለመዳኺም
+titgebelumekh ቲለምዱሜኽ allemed khum አልለመድኹም
+titgebelumesh ቲተጌበሉሜሽ alelmadshim አለመድሺም
+3 yelemdumel ይለምዱሜል allemidum አልለመዱም
+tiselemdumet ቲለምዱሜት
+C. Variation to form negatives
+a. Simple imperfect, prefixes ay (አይ) forms negative jussive
+(1) aysebar አይሲበር አዞ (ሑዋ) አይሲበር። አሐድ ኢንጪም ኒኸሹሜና።
+(2) atsebar አትሲበር ሐዬ ቁሉኡ አትሲበር፡ አሹራሌ ናርደሐና።
+(3) ayqebar አይቂበር አፎቻቤ ዚሞታው አይቂበርማ ያጮሖል፡ ይቀበሮሜል።
+Negative formation patterns
+1. Negative with prefix of zay (ዘይ), applied in sentences
+(1) zeyferka ዘይፊረካ መርፊ መጦራ ዚይፊረክ ሚን ቲላሐኸ?
+(2) zaykhun ዘይኹን ሺኢሽቲ ቢላይ ሐረት ዘይኹን ሐጃሌ አቲጬነቅ፡
+(3)zayemna ዘይኢመና አሐድ ዘዩቃማ ዘይኢማናባሕ ይሊጣል። ሚንጬነቄኸ?
+2. Simple imperfect in negation to express contradiction or rejection
+yeferkamel ይፈርኩሜል (a) አስታዝ ፈረንሳዊ ሲናን ይፈረኩሜል (አተጬንቃ)
+yeshemiqumeh ይሺምቁሜል (b) አትሔብራ አሐድሺኢም ይሸምቁሜል። (ይምደኻል)
+yettawaru mel ይጠወሩሜል (c) መሰናንቤ: መትካሐለቤ ይጣወሩሜል። (መጢዞኻነ)
+INTERMEDIATE LEVEL HARARI GRAMMAR 37
+
+--- TABLE 1
+ | Present akha/ weqti አኸ ወቅቲ | Past ሑሉፍ ዛየወቅቲ
+1 | etegablumekh ኤትገበሉሜኽ | altegebulkhum አልቲጌበልኹም
+ | nelemdumena ኒለምዱሜና | allemed khum አልለመድኹም
+2 | titgeblumekh ቲትጌበሉሜኽ tileemedumesh ቲለምዱሜሸ | allegebel shirm አልቲጌበልሺም alemedkhim አልለመዳኺም
+ | titgebelumekh ቲለምዱሜኽ titgebelumesh ቲተጌበሉሜሽ | allemed khum አልለመድኹም alelmadshim አለመድሺም
+3 | yelemdumel ይለምዱሜል tiselemdumet ቲለምዱሜት | allemidum አልለመዱም
+
+--- TABLE 2
+(1) aysebar | አይሲበር | አዞ (ሑዋ) አይሲበር። አሐድ ኢንጪም ኒኸሹሜና።
+(2) atsebar | አትሲበር | ሐዬ ቁሉኡ አትሲበር፡ አሹራሌ ናርደሐና።
+(3) ayqebar | አይቂበር | አፎቻቤ ዚሞታው አይቂበርማ ያጮሖል፡ ይቀበሮሜል።
+
+--- TABLE 3
+(1) zeyferka | ዘይፊረካ | መርፊ መጦራ ዚይፊረክ ሚን ቲላሐኸ?
+(2) zaykhun | ዘይኹን | ሺኢሽቲ ቢላይ ሐረት ዘይኹን ሐጃሌ አቲጬነቅ፡
+(3)zayemna | ዘይኢመና | አሐድ ዘዩቃማ ዘይኢማናባሕ ይሊጣል። ሚንጬነቄኸ?
+
+--- TABLE 4
+yeferkamel | ይፈርኩሜል | (a) አስታዝ ፈረንሳዊ ሲናን ይፈረኩሜል (አተጬንቃ)
+yeshemiqumeh | ይሺምቁሜል | (b) አትሔብራ አሐድሺኢም ይሸምቁሜል። (ይምደኻል)
+yettawaru mel | ይጠወሩሜል | (c) መሰናንቤ: መትካሐለቤ ይጣወሩሜል። (መጢዞኻነ)

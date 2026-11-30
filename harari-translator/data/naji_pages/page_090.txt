@@ -1,0 +1,48 @@
+### PAGE 90
+BREAK DOWN OF HARARI GRAMMAR
+Harari verb imperfect
+(Simple present)
+Break down and extract the root verb from compound
+dukan ዱካን ይደልጊዛላች yidilgizalch
+1
+-zalch ዛለች  delega ዲለጋ is verb
+metwakhable መተዋኸብሌ ይዲጂዛላች yidigizalach
+2
+-zalach ዛለች dija ዲጃ
+bagih በጂሕ ይቀህሚዛለች yeqahmizalach
+3
+-zalach ዛለች  qamha ቀመሐ
+qubri ቀብሪ ይኸሪዛላች yekharizalach
+4
+-zalach ዛለች khara ኸራ .. verb
+metwakhable መትዋኸብሌ ይኽሸዛለች yekhashhizalach
+5
+zalach ዛለች wakhaba ወኻባ.. verb
+N.B.
+ Harari verbs in the table are ዲለጋ# ዲጃ# ቀመሓ# ኸራ# ወኸባ...
+ Compound verb ይደልጊዛላች# ይደጅዛላች# ይቀህሚዛለች#ይኸረዛላች# ይኸሽዛላች.
+ Tense events above are simple present (imperfect) not past tense.
+The suffix in 5 examples ach (አች)  ዛልአች indicate plural number to agree to
+subject accordingly.
+1) If the writer maintains the relative in helping verbs, what are relative perfect and imperfect.
+Exercise 6.4
+ኢሾውት ያሺ ጩቅቲያች መንበርቲ መኽና መትርኸብ ያሪዛለቹ ጢራሕ.
+a) አኸ ወቅቲ ያሪ _____________________________________________________________
+b)ሑሉፍ ዛያ ወቅቲ ___________________________________________________________
+2) Is this terminology used in classroom English class?
+ኢሾውት ያሺ ጪቂትያች አላይ ሲናንቤ ይታወቂናሉ?
+Yes. ኢይታወቃሉ_____________________________________________________________
+No.ሜይታወቁሜሉ____________________________________________________________
+INTERMEDIATE LEVEL HARARI GRAMMAR 82
+
+--- TABLE 1
+1 | dukan ዱካን | ይደልጊዛላች yidilgizalch
+ |  | -zalch ዛለች  delega ዲለጋ is verb
+2 | metwakhable መተዋኸብሌ | ይዲጂዛላች yidigizalach
+ |  | -zalach ዛለች dija ዲጃ
+3 | bagih በጂሕ | ይቀህሚዛለች yeqahmizalach
+ |  | -zalach ዛለች  qamha ቀመሐ
+4 | qubri ቀብሪ | ይኸሪዛላች yekharizalach
+ |  | -zalach ዛለች khara ኸራ .. verb
+5 | metwakhable መትዋኸብሌ | ይኽሸዛለች yekhashhizalach
+ |  | zalach ዛለች wakhaba ወኻባ.. verb

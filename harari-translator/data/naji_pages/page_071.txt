@@ -1,0 +1,51 @@
+### PAGE 71
+BREAK DOWN OF HARARI GRAMMAR
+Harari Compound verbs exist conjugated (inflected)
+ It is to the analysis of the action telling Harari verb into pre verb as in example. Lakam ለከም
+comes before, and how the verbs vary in conjugations according to tense, number, and gender is
+contained in the following table.
+S.N Preverbal verb Harari Meaning intended
+1 lakam ilakh ለከም ኢላኸ I approach አን አኻኸገረብ ለከምኢላኽ።
+2 lakam nilana ለከም ኒላና we approach ኢናች ጋርኾ ለከምኒላና።
+3 lakam tilakh ለከም ቲለኽ you approach አኻኽ ኢናች ገረብ ለከም ቲላኽ
+4 lakam tilash ለከም ቲላሸ you approach አኻሽ አዜ ገረብ ለከምቲላሸ
+5 lakm tilakhu ለከም ቲላኹ you approach አኸኻች ኢናች ፎኝ ለከምቲላኹ
+6. lakam yilal ለከምይላል he approaches አዞ አዜፎኝ ለከም ይላል
+7 lakem tilat ለከም ቲላት she approaches አዜ አዞገረብ ለከምቲላት
+8 lakamyilalu ለከም ይላሉ they approach አዚያች ኢናች ገረብ ለከም ይላሉ
+Harari Basic verbs
+ Verb (ነሰአ) action word (ኢሾውት ጩቅቲ)
+Meaning
+S.N Basic verb (Harari) contained Tense
+1 yenesal ይነሳል He takes Present simple
+2 tinasat ቲነሳት She takes Present simple (f)
+3 tinasakh ቲነሳኽ You take (m) Present
+4 tinasash ቲነሳሸ You take (f) Present future
+5 inasakh ኢናሳኽ I take Present
+6 yenasalu ይነሳሉ They take Plural (f)
+7 tinasakhu ቲነሳኹ You take Plural
+8 ninsana ኒነሳና We take Plural
+INTERMEDIATE LEVEL HARARI GRAMMAR 63
+
+--- TABLE 1
+ | S.N |  |  | Preverbal verb |  |  | Harari |  |  | Meaning intended | 
+1 |  |  | lakam ilakh |  |  | ለከም ኢላኸ |  |  | I approach አን አኻኸገረብ ለከምኢላኽ። |  | 
+2 |  |  | lakam nilana |  |  | ለከም ኒላና |  |  | we approach ኢናች ጋርኾ ለከምኒላና። |  | 
+3 |  |  | lakam tilakh |  |  | ለከም ቲለኽ |  |  | you approach አኻኽ ኢናች ገረብ ለከም ቲላኽ |  | 
+4 |  |  | lakam tilash |  |  | ለከም ቲላሸ |  |  | you approach አኻሽ አዜ ገረብ ለከምቲላሸ |  | 
+5 |  |  | lakm tilakhu |  |  | ለከም ቲላኹ |  |  | you approach አኸኻች ኢናች ፎኝ ለከምቲላኹ |  | 
+6. |  |  | lakam yilal |  |  | ለከምይላል |  |  | he approaches አዞ አዜፎኝ ለከም ይላል |  | 
+7 |  |  | lakem tilat |  |  | ለከም ቲላት |  |  | she approaches አዜ አዞገረብ ለከምቲላት |  | 
+8 |  |  | lakamyilalu |  |  | ለከም ይላሉ |  |  | they approach አዚያች ኢናች ገረብ ለከም ይላሉ |  | 
+
+--- TABLE 2
+S.N | Basic verb |  |  |  |  | Meaning |  | Tense
+ |  |  | (Harari) |  |  | contained |  | 
+1 | yenesal | ይነሳል |  |  | He takes |  |  | Present simple
+2 | tinasat | ቲነሳት |  |  | She takes |  |  | Present simple (f)
+3 | tinasakh | ቲነሳኽ |  |  | You take (m) |  |  | Present
+4 | tinasash | ቲነሳሸ |  |  | You take (f) |  |  | Present future
+5 | inasakh | ኢናሳኽ |  |  | I take |  |  | Present
+6 | yenasalu | ይነሳሉ |  |  | They take |  |  | Plural (f)
+7 | tinasakhu | ቲነሳኹ |  |  | You take |  |  | Plural
+8 | ninsana | ኒነሳና |  |  | We take |  |  | Plural

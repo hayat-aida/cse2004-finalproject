@@ -1,0 +1,48 @@
+### PAGE 73
+BREAK DOWN OF HARARI GRAMMAR
+ Preverb ሑሉፍ is provided in the following table, huluf (ሑሉፍ) is conjugated in time
+(Tense), in number singular/plural and gender, (feminine/masculine)
+No Compound verb Harari Meanings
+1 huluf ialakh ሑሉፍ ኢላኽ I pass
+2 huluf nilana ሑሉፍ ኒላና We pass
+3 huluf tilakh ሑሉፍ ቲላኽ You pass (m)
+4 huluf tilash ሑሉፍ ቲላሸ You pass(f)
+5 huluf tilakhu ሑሉፍ ቲላኹ You pass (pl)
+6 huluf yelal ሑሉፍ ይላል He passes
+7 huluf telat ሑሉፍ ቲላት She passes
+8 huluf yalalu ሑሉፍ ይላሉ They pass
+ In similar token yeqin asha (የቂን አሸ) is conjugated (inflected)
+No Yeqin asha የቂን አሸ Confirm
+1 yoqin ashakh የቂን አሸኽ I confirm/ አን የቂን አሻኽ።
+2 yoqin nashana የቂን ናሻና We confirm/ ኢናች የቂን ናሸና።
+4 yoqin fashakh የቂን ታሸኽ You confirm(m)/ አኸኽ የቂን ታሻክ።
+5 yoqin tashsh የቂን ታሻሽ You confirm / አኸሸ የቂን ታሻሸ።
+6 yoqin tashakhu የቂን ታሸኹ You confirm (p)/ አኸኻች የቂን ታሻኹ።
+7 yoqin yashal የቂን ያሸል He confirms/ ሑዋ የቂን ያሻል።
+8 yoqin tashat የቂን ታሸት She confirms/ ሒያ የቂን ታሻት።
+9 yoqin tashakhu የቂን ታሸኹ You confirm (p)/ አኻኻች የቂንታሻኹ።
+10 yoqin yashalu የቂን ያሸሉ They confirm/ አዚያች የቂን ያሻሉ።
+INTERMEDIATE LEVEL HARARI GRAMMAR 65
+
+--- TABLE 1
+ | No |  |  | Compound verb |  |  | Harari |  |  | Meanings | 
+1 |  |  | huluf ialakh |  |  | ሑሉፍ ኢላኽ |  |  | I pass |  | 
+2 |  |  | huluf nilana |  |  | ሑሉፍ ኒላና |  |  | We pass |  | 
+3 |  |  | huluf tilakh |  |  | ሑሉፍ ቲላኽ |  |  | You pass (m) |  | 
+4 |  |  | huluf tilash |  |  | ሑሉፍ ቲላሸ |  |  | You pass(f) |  | 
+5 |  |  | huluf tilakhu |  |  | ሑሉፍ ቲላኹ |  |  | You pass (pl) |  | 
+6 |  |  | huluf yelal |  |  | ሑሉፍ ይላል |  |  | He passes |  | 
+7 |  |  | huluf telat |  |  | ሑሉፍ ቲላት |  |  | She passes |  | 
+8 |  |  | huluf yalalu |  |  | ሑሉፍ ይላሉ |  |  | They pass |  | 
+
+--- TABLE 2
+ | No |  |  | Yeqin asha |  |  |  | የቂን አሸ |  |  | Confirm | 
+1 |  |  | yoqin |  | ashakh |  | የቂን አሸኽ |  |  | I confirm/ |  | አን የቂን አሻኽ።
+2 |  |  | yoqin |  | nashana |  | የቂን ናሻና |  |  | We confirm/ |  | ኢናች የቂን ናሸና።
+4 |  |  | yoqin |  | fashakh |  | የቂን ታሸኽ |  |  | You confirm(m)/ |  | አኸኽ የቂን ታሻክ።
+5 |  |  | yoqin |  | tashsh |  | የቂን ታሻሽ |  |  | You confirm / |  | አኸሸ የቂን ታሻሸ።
+6 |  |  | yoqin |  | tashakhu |  | የቂን ታሸኹ |  |  | You confirm (p)/ |  | አኸኻች የቂን ታሻኹ።
+7 |  |  | yoqin |  | yashal |  | የቂን ያሸል |  |  | He confirms/ |  | ሑዋ የቂን ያሻል።
+8 |  |  | yoqin |  | tashat |  | የቂን ታሸት |  |  | She confirms/ |  | ሒያ የቂን ታሻት።
+9 |  |  | yoqin |  | tashakhu |  | የቂን ታሸኹ |  |  | You confirm (p)/ |  | አኻኻች የቂንታሻኹ።
+10 |  |  | yoqin |  | yashalu |  | የቂን ያሸሉ |  |  | They confirm/ |  | አዚያች የቂን ያሻሉ።

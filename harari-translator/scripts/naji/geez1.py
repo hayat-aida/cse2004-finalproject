@@ -1,0 +1,71 @@
+"""Convert Power Ge'ez "Ge'ez-1" legacy font text (as extracted from PDFs) to Unicode Ethiopic.
+
+The mapping was reverse-engineered from glyph renderings in Ali Naji's
+"Break Down of Harari Grammar" (2012). Syllables are either a single precomposed
+glyph, or a base glyph followed by a vowel-mark glyph (< = u, = or > = i, ? or @ = e).
+"""
+
+BASE = {
+    # ሀ ሐ
+    0x47: "ሀ", 0x48: "ሃ", 0x49: "ህ", 0x4A: "ሆ",
+    0x4E: "ሐ", 0x4F: "ሑ", 0x50: "ሓ", 0x51: "ሕ", 0x52: "ሖ",
+    # ለ መ
+    0x4B: "ለ", 0x4C: "ላ", 0x4D: "ል", 0x41: "ሎ",
+    0x53: "መ", 0x54: "ማ", 0x55: "ም", 0x56: "ሞ", 0x59: "ሥ",
+    # ረ ሰ ሸ
+    0x5B: "ረ", 0x5C: "ሩ", 0x5D: "ሪ", 0x5E: "ራ", 0x5F: "ሬ", 0x60: "ር", 0x61: "ሮ",
+    0x63: "ሰ", 0x64: "ሳ", 0x65: "ስ", 0x66: "ሶ",
+    0x67: "ሸ", 0x68: "ሻ", 0x69: "ሽ", 0x6A: "ሾ",
+    # ቀ በ ቨ ተ ቸ
+    0x6B: "ቀ", 0x6C: "ቁ", 0x6D: "ቂ", 0x6E: "ቃ", 0x6F: "ቄ", 0x70: "ቅ", 0x71: "ቆ",
+    0x75: "በ", 0x76: "ባ", 0x77: "ብ", 0x78: "ቦ", 0x79: "ቨ",
+    0x7D: "ተ", 0x7E: "ቱ", 0x2B: "ቲ", 0x201A: "ቴ", 0x192: "ት", 0x201E: "ቶ",
+    0x2020: "ቸ", 0x2021: "ቹ", 0x2C6: "ቺ", 0x2030: "ቻ", 0x160: "ቼ", 0x2039: "ች", 0x152: "ቾ",
+    # ነ ኘ አ
+    0x2019: "ነ", 0x201C: "ና", 0x201D: "ን", 0x2022: "ኖ",
+    0x2013: "ኘ", 0x2014: "ኛ", 0x2DC: "ኝ", 0x2122: "ኞ",
+    0x203A: "አ", 0x2A: "ኡ", 0x153: "ኣ",
+    # ከ ኸ ወ
+    0x178: "ከ", 0x22: "ካ", 0xA1: "ክ", 0xA2: "ኮ",
+    0xA4: "ኸ", 0xA5: "ኻ", 0xA6: "ኽ", 0xA7: "ኾ",
+    0xA8: "ወ", 0xA9: "ዊ", 0xAA: "ዋ", 0xAB: "ዌ", 0xAC: "ዉ", 0xAD: "ዎ",
+    # ዘ የ ደ ጀ ገ
+    0xB2: "ዘ", 0xB3: "ዛ", 0xB4: "ዝ", 0xB5: "ዞ",
+    0xBE: "የ", 0xBF: "ዩ", 0xC0: "ዪ", 0xC1: "ያ", 0xC2: "ዬ", 0xC3: "ይ", 0xC4: "ዮ",
+    0xC5: "ደ", 0xC6: "ዱ", 0xC7: "ዳ", 0xC8: "ዴ", 0xC9: "ድ", 0xCA: "ዶ",
+    0xCB: "ጀ", 0xCC: "ጁ", 0xCD: "ጃ", 0xCE: "ጄ", 0xCF: "ጅ",
+    0xD1: "ገ", 0xD2: "ጋ", 0xD3: "ግ", 0xD4: "ጎ",
+    # ጠ ጨ ጸ ፈ ፐ
+    0xD6: "ጠ", 0xD7: "ጣ", 0xD8: "ጥ", 0xD9: "ጦ",
+    0xDA: "ጨ", 0xDB: "ጩ", 0xDC: "ጪ", 0xDD: "ጫ", 0xDE: "ጬ", 0xDF: "ጭ", 0xE0: "ጮ",
+    0xE5: "ጸ",
+    0xF0: "ፈ", 0xF1: "ፉ", 0xF2: "ፊ", 0xF3: "ፋ", 0xF4: "ፌ", 0xF5: "ፍ", 0xF6: "ፎ",
+    0xF9: "ፐ", 0xFA: "ፒ", 0xFB: "ፓ", 0xFD: "ፕ",
+    # punctuation / digits pass through
+    0x3A: "፡", 0x3B: "?",
+}
+MARKS = {0x3C: 1, 0x3D: 2, 0x3E: 2, 0x3F: 4, 0x40: 4}  # vowel order offset: u, i, i, e, e
+PASSTHRU = set(range(0x30, 0x3A)) | {0x20, 0x21, 0x27, 0x28, 0x29, 0x2D, 0x2E, 0x2F}
+
+
+def _with_order(ch: str, order: int) -> str:
+    if ch == "ወ" and order == 1:
+        return "ው"  # this font draws ው as ወ + the u-mark
+    base = (ord(ch) - 0x1200) // 8 * 8 + 0x1200
+    return chr(base + order)
+
+
+def convert(text: str) -> str:
+    out: list[str] = []
+    for c in text:
+        o = ord(c)
+        if o in MARKS and out and "ሀ" <= out[-1] <= "፿":
+            out[-1] = _with_order(out[-1], MARKS[o])
+        elif o in BASE:
+            out.append(BASE[o])
+        elif o in PASSTHRU:
+            out.append(c)
+        else:
+            out.append("�")  # unknown glyph: flag for review
+    s = "".join(out).replace("፡፡", "።")
+    return s

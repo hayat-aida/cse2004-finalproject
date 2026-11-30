@@ -1,0 +1,927 @@
+headword,headword_latin,part_of_speech,lang,gloss,example_har,example_translation,notes,page
+ኢሂት,ehit,n,en,sister,,,glossary example of adjectivization; possessive adjective form ኢሂትዛጥ (ihitezat),11
+አፈር,afar,n,en,earth,ነጪህ አፈር,,glossary example; ነጪህ አፈር (nechih afar) given as modifier functional adjective,11
+ሌጣ,leta,v,en,,,,"conjugation example: past form (series ሌጣ / ኢሊጣኽ / ኒሊጣና / ይሊጣሉ = past, present, future); meaning not given",11
+ኢሊጣኽ,ilitakh,v,en,,,,conjugation example of ሌጣ; listed with present/future forms; meaning not given,11
+ኒሊጣና,nilitana,v,en,,,,conjugation example of ሌጣ; listed with present/future forms; meaning not given,11
+ይሊጣሉ,yilitalu,v,en,,,,conjugation example of ሌጣ; future form per book; meaning not given,11
+አል,al,,en,,,,conjugated element forming compound imperfect (e.g. ይሰብራል); also 'al' in verb of existence,11
+ይሰብራል,yisebral,v,en,,,,compound imperfect (present/future affirmative) of ሰበራ; = simple imperfect + conjugated al,11
+ይሰብሪዛል,yesebri zal,v,en,,,,relative imperfect of ሰበራ (with zal),11
+ሰበራ,sabara,v,en,,,,basic verb stem cited in 'Harari verb basic' (ይሰብራል = yi- + stem + -al),11
+ይሰብራሉ,yisebralu,v,en,,,,form of ሰበራ with yi- prefix and -lu suffix,11
+ባያ,baya,v,en,said,,,composite/compound verb element,11
+አሻ,asha,v,en,"made, did; do",,,composite/compound verb element; forms many noun+asha collocations,11
+ኻና,khana,v,en,become,,,composite/compound verb element,11
+-አች,-ach,,en,plural suffix,,,"number marker, e.g. afochach",12
+የስበር,yasbar,v,en,,,,jussive/imperative form; paired with ተሰበር,12
+ተሰበር,tasbar,v,en,,,,jussive/imperative form; paired with የስበር,12
+የሼምቂ,yeshemqi,v,en,,,,jussive/imperative form; paired with ተሼምቂ,12
+ተሼምቂ,tesemqi,v,en,,,,jussive/imperative form; paired with የሼምቂ,12
+የግለብጢ,yaglibti,v,en,,,,jussive/imperative form; paired with ተግለብጠ,12
+ተግለብጠ,tegilabti,v,en,,,,jussive/imperative form; paired with የግለብጢ,12
+ዛል,zal,,en,while,,,relative imperfect marker expressing continuity; modern 'while' morpheme (older form ሳል),12
+ሖጂ,hoji,adv,en,,,,temporal adverb; meaning not given,13
+አኻ,akha,adv,en,,,,temporal adverb; meaning not given,13
+ጊሽ,gish,adv,en,,,,temporal adverb; meaning not given,13
+ሐል,hal,v,en,"is (present), exists",አባሐል,,verb of existence / copula; negative ኤሉም,13
+ኤሉም,elum,v,en,he isn't; it isn't,ሊጂ ኤሉም,,negative verb of existence,13
+ጠቢይቅ ጠባ,,n,en,stress,,,term for stress (Qoram),13
+ኡውን,unn,n,en,stone,,,long vowel example,13
+ኡውሪ,urri,adj,en,wild,,,long vowel example,13
+ሱዉት,sut,n,en,light,,,long vowel example,13
+ፋውር,fur,n,en,"rat, mouse",,,long vowel example,13
+ፊይዝ,fiz,n,en,face,,,"long vowel example; text also shows 'fil ፊይት' next to 'face', layout unclear",13
+ሰደባ,sadaba,v,en,insult,,,stress (gemination) example,14
+አርራት,arat,n,en,tongue,,,stress (gemination) example,14
+አልላ,alla,n,en,God,,,stress (gemination) example,14
+አዞ,azzo,pron,en,he,,,,14
+አዜ,azze,pron,en,she,,,,14
+ሐዋ,huwa,pron,en,he,,,used by Abdurahman Gerad instead of አዞ,14
+ሐያ,hiya,pron,en,she,,,used by Abdurahman Gerad instead of አዜ,14
+ሐረሪ ጩቅቲ,,phrase,en,Harari diction,,,section title,15
+አፎቻ,afocha,n,en,"neighbor, neighborhood, section of locality, association of neighbors participating in various social activities such as wedding and funeral",አፎቻ ሌጣ,joined the afocha,Leslau dictionary sample,15
+ጋር አፎቻ,gar afocha,phrase,en,with neighbor afocha,,,collocation with አፎቻ,15
+አፎቻ ሌጣ,afocha leta,phrase,en,joined the afocha,,,collocation with አፎቻ,15
+አፎቻ ተዳበላ,afocha tadabala,phrase,en,became member of afocha,,,collocation with አፎቻ,15
+አል,al,,en,negation prefix,,,prefixed (fixed before) a word,16
+አልደላጊ,aldelagi,adj,en,idle,,,with negation prefix al-,16
+ዘልባድ,zalbad,,en,with no acquaintance,,,with negation al,16
+ኢስል,isal,,en,while he is,,,is- prefix collocation,16
+ኢሰአሐድ,is ahad,,en,some,,,is- prefix collocation,16
+ኢሰአሐድጊር,isahad gir,adv,en,sometimes,,,is- prefix collocation,16
+ኢሰበልበላት,isbalbalat,adj,en,different,,,is- prefix collocation,16
+ኢሰ ሙጥጢ,ismutti,adv,en,"apart, separate",,,is- prefix collocation,16
+ኡሰሑልሉ,shulu,,en,in truth,,,is- prefix collocation,16
+አው,aw,n,en,"father, proprietor of object (owner)",,,,16
+አውዋ አይ,awa ay,phrase,en,parents,,,collocation with አው,16
+አዋ አይ ዘሌላ,awa ay zelea,phrase,en,orphan,,,collocation with አው,16
+አዋ ወልዲ,aw waldi,phrase,en,step brother,,,collocation with አው,16
+አውሓጂ,aw haji,n,en,husband,,,collocation with አው,16
+አውኸጢብ,aw khatib,n,en,the imam,,,collocation with አው,16
+አዋች,awach,n,en,the shrine (awabadir),,,collocation with አው,16
+ጊር,gir,conj,en,"time, if (conditionality)",,,,16
+ሰላትጊር,salat gir,adv,en,"at noon, in mid day",,,collocation with ጊር,16
+አነሳጊር,anasa gir,adv,en,"at least, in bare minimum",,,collocation with ጊር,16
+ኢሰታንጊር,istan gir,adv,en,"perhaps, maybe, probably",,,collocation with ጊር,16
+አልታጊሩም,alta girum,conj,en,"or else, if not",,,collocation with ጊር,16
+በጂሕጊር,bajih gir,adv,en,"often, frequently",,,collocation with ጊር,16
+አብዛሕጊሩም,abzah girum,adv,en,"most, often",,,collocation with ጊር,16
+ሲናን,sinan,n,en,"language, word, speech, conversation",ሐረሪ ሲናን,language of Harar city,,17
+ሲናን በጂሕ,sinan bejih,phrase,en,"talkative, chatting box",,,collocation with ሲናን,17
+ሐረሪ ሲናን,Harari sinan,phrase,en,language of Harar city,,,collocation with ሲናን,17
+ሲናናም,sinanam,adj,en,"quarrelsome, verbally offensive",,,collocation with ሲናን,17
+ተሴነና,tesenana,v,en,summoned by somebody or court,,,collocation with ሲናን,17
+አሴነና,asenena,v,en,"spoke, uttered, articulated",,,collocation with ሲናን,17
+ታ ጊር,ta gir,conj,en,"if it is, if so",,,ta collocation,17
+አልታ ጊሩም,alta grum,conj,en,otherwise,,,ta collocation,17
+አልታኑም,alt anum,,en,in other option (choice),,,ta collocation,17
+ጡንሱስ,tunsus,n,en,wedding dances and songs performed in ceremonies,ጡንሱስ ጋር,the house of wedding,,17
+ጡንሱስ ጋር,tunsus gar,phrase,en,the house of wedding,,,collocation with ጡንሱስ,17
+ጡንሱስ መትፌቀር,tunsus metifeqar,phrase,en,dance by mugad,,,collocation with ጡንሱስ,17
+ታጪና,tachina,adv,en,yesterday,,,p.17 entry text reads 'ጪ ና' (glyph dropped); spelling from p.18 N.B.; variant ታኢና; -ina/-na time suffix,17
+ሴሰቲና,sestina,adv,en,the day before yesterday,,,-ina time suffix,17
+ራቲና,ratina,adv,en,the day before 3 days,,,-ina time suffix,17
+አምና,amna,adv,en,last year,,,-na time suffix,17
+ቃሕዋ,qahwa,n,en,drink prepared from products of coffee leaves,,,,17
+ቁጢ ቀሕዋ,qutti qahwa,phrase,en,a drink from leaf of coffee,,,collocation with ቃሕዋ,17
+ሐሸር ቀህዋ,hasher qahwa,phrase,en,drink from peel of coffee bean,,,collocation with ቃሕዋ,17
+ቀህዋ መሐለቅ,,phrase,en,money contributed during mourning by mother afocha,,,collocation with ቃሕዋ,17
+በጣህ,battah,adj,en,flat,በጣህ ኢንጪ የትኺሻነሐል,,Arabic loanword (Leslau),19
+ሐማል,hammal,n,en,porter,ሐማል ኒባሮት ታጊር የቅሪ,,Arabic loanword (Leslau),19
+ዳኢም,daim,adv,en,always,ዳኢም አኻሸባሒን ሐልኹ,,Arabic loanword (Leslau),19
+ራሓ,raha,n,en,comfort,ራሓ መሌጣ ታጊር ጠያራታ,,Arabic loanword (Leslau),19
+ሸማ,shama,n,en,candle,ሽማ ቢርና ፊዝቤ የትቂሩሜል,,Arabic loanword (Leslau); collocation spelled ሽማ; romanization 'shama berna yedil gumel' does not match the Ethiopic,19
+ሰፋጣ,safata,n,en,joke,ሰፋጣ በጂህ ይትአመኑሜል,,Arabic loanword (Leslau),19
+ጡጥ,tut,n,en,cotton,ጡጥ ኢራዝ ቂምጪር ይላል,,Arabic loanword (Leslau),19
+ጣቃ,taqa,n,en,roll,ጣቃ አቡጅዲ ወኸባ ይለሎሖል,,Arabic loanword (Leslau),19
+አተር,ataur,n,en,bean,አተር ሐርሺ ጢነዮንታ,,Arabic loanword (Leslau),19
+ታአዚያ,taeizia,n,en,consolation,ታአዚያ ጋርቤ ሐንጉር ኤሉም,,Arabic loanword (Leslau),19
+አቅሊ,aqli,n,en,intelligence,አቅሊ ቂባጭ የትማጃል,,Arabic loanword (Leslau),19
+ፍራሽ,firash,n,en,mattress,ጡጥ ፍራሸ ይሪዝናል,,Arabic loanword (Leslau),19
+ቃጢራ,qatira,adj,en,sleepless,ቃጢራ ማሐደር ይትኺሹሜል,,Arabic loanword (Leslau),19
+ሙዝ,muz,n,en,banana,ሙዝ ቁሻሽ ያድቃል ተቄራሕ!,,Arabic loanword (Leslau),19
+ነዚፍ,nazif,adj,en,clean,ነዚፍ ከሊም ይሱቻል,,Arabic loanword (Leslau),19
+የቂን,yaqin,adj,en,certain,የቂን ዚታ ይዋራል,,Arabic loanword (Leslau),19
+ወሲያ,wasiya,n,en,last will,ባድ ወሲያ ዚመሳንታ,,Arabic loanword (Leslau),19
+ኒሰፊ,nisifi,n,en,half,ኒሰፊ ገበታ ያንሳልዋ ሚለአ,,Arabic loanword (Leslau),19
+ሊባነት,libanet,n,en,incense,ሊባነት ሙዳይ አልሪኹም,,Arabic loanword (Leslau),19
+ኮኒፍ,kanif,n,en,latrine,ከኒፍ ገዱ ይኸራሌ ባዬ,,Arabic loanword (Leslau); collocation spells ከኒፍ,19
+ቄህሪ,qehuri,,en,,አገበሪ ቄሕሪ,shepherded,metathesis variant ቄረሂ; meaning given only for usage,20
+ወህሪ,wahri,,en,,ወሐሪ ቤቀድ,before a month,metathesis variant ወርሂ; meaning given only for usage,20
+ፎሕሪ,fohri,,en,,ፉዲ ፎርሒ,worm,metathesis variant ፎርሃሒ; meaning given only for usage,20
+ጊድገድ,gidaged,,en,,ጊደገድ ገርብ,to the wall side,metathesis variant ደገደግ; meaning given only for usage,20
+ከተምበሪ,ketemberi,,en,,ቁፉል ከተምበሪ,Locked gate,metathesis variant ተከምበሪ; meaning given only for usage,20
+አሌሐቃ,aleheqa,v,en,,መሐለቅ አሌሐቃ,lent money,metathesis variant አሌቀሐ; meaning given only for usage,20
+ቂቢላ,qibla,,en,,ኪም ቂልባ ፎኝ,to north side,metathesis variant ቂልባ; meaning given only for usage,20
+አፍዊ,awfi,,en,,አውፊ አሻ,"forgave, excused",metathesis variant አወፊ; meaning given only for usage,20
+ኸዘራኒ,khazerani,n,en,,ራጋ ኻዘራኒ,elderly hand stick,metathesis variant ኸረዛኒ; meaning given only for usage,20
+በርቲ,berti,n,en,,በርቲ ቢላይ,without stick,metathesis variant በትሪ; meaning given only for usage,20
+አገበሪ ቄሕሪ,agaberi qehri,phrase,en,shepherded,,,metathesis example (ቄህሪ ~ ቄረሂ),20
+ወሐሪ ቤቀድ,wahri beqed,phrase,en,before a month,,,metathesis example (ወህሪ ~ ወርሂ),20
+ፉዲ ፎርሒ,Forhi,phrase,en,worm,,,metathesis example (ፎሕሪ ~ ፎርሃሒ),20
+ጊደገድ ገርብ,gidaged,phrase,en,to the wall side,,,metathesis example (ጊድገድ ~ ደገደግ),20
+ቁፉል ከተምበሪ,Ketembri quful,phrase,en,locked gate,,,metathesis example (ከተምበሪ ~ ተከምበሪ),20
+መሐለቅ አሌሐቃ,mehaleq alehaqa,phrase,en,lent money,,,metathesis example (አሌሐቃ ~ አሌቀሐ),20
+ኪም ቂልባ ፎኝ,kim qilba fogn,phrase,en,to north side,,,metathesis example (ቂቢላ ~ ቂልባ),20
+አውፊ አሻ,awfi asha,phrase,en,"forgave, excused",,,metathesis example (አፍዊ ~ አወፊ),20
+ራጋ ኻዘራኒ,raga khzarani,phrase,en,elderly hand stick,,,metathesis example (ኸዘራኒ ~ ኸረዛኒ),20
+በርቲ ቢላይ,berti belay,phrase,en,without stick,,,metathesis example (በርቲ ~ በትሪ),20
+ኢባዳ አሻ,ibada asha,phrase,en,prayed,,,collocation ኢባዳ (ibada) + asha; noun + asha (general),23
+አብሱም አሻ,absum asha,phrase,en,circumcise,,,collocation አብሱም (absum) + asha,23
+ደረር አሻ,darar asha,phrase,en,"do harm, injured",,,collocation ደረር (darar) + asha,23
+ኒካህ አሻ,nikhah asha,phrase,en,conclude marriage,,,collocation ኒካህ (nikhah) + asha,23
+ገልጌብ አሻ,gelge asha,phrase,en,conversed with,,,collocation ገልጌብ (gelge) + asha,23
+ኢዝኒ አሻ,izni asha,phrase,en,"permitted, excused",,,collocation ኢዝኒ (izni) + asha,23
+አዝሊ አሻ,azli asha,phrase,en,depose,,,collocation አዝሊ (azli) + asha,23
+ሰብሪ አሻ,sabri asha,phrase,en,"endured, tolerated",,,asha with abstract noun ሰብሪ (sabri),23
+ሁዝኒ አሻ,huzni asha,phrase,en,"condoled, in sympathy",,,asha with abstract noun ሁዝኒ (huzni),23
+ቁይ አሻ,quy asha,phrase,en,"angrily, furiously",,,asha with abstract noun ቁይ (quy); also cited as compound verb p.11,23
+ሒሰቲ አሻ,histi asha,phrase,en,envied,,,asha with abstract noun ሒስቲ (histi),23
+ሩህዋይ አሻ,ruhway asha,phrase,en,in apprehension,,,asha with abstract noun ሩህ ዋይ (ruhway),23
+ሱዋክአሻ,sumak asha,phrase,en,brushed (teeth),,,asha with concrete noun ሱዋክ (sumak),23
+ሶፋ አሻ,sofa asha,phrase,en,to sharpen metal,,,asha with concrete noun ሶፋ (sofa),23
+ቡፍ አሻ,buf asha,phrase,en,"fan, blew",,,asha with concrete noun ቡፍ (buf),23
+ሒርጊ አሻ,hirgi asha,phrase,en,counsel on issue,,,noun + asha (ሒርጊ),23
+ሲናን አሻ,sinan asha,phrase,en,quarreled verbally,,,noun + asha (ሲናን),23
+ፊሪ አሻ,fire asha,phrase,en,bear fruit in effort,,,noun + asha (ፊሪ),23
+መላ አሻ,mala asha,phrase,en,resolved to solution,,,noun + asha (መላ),23
+ዚመእናእሱም,Zemaina sum,n,en,abstract noun,,,grammatical term,23
+ኪዝ,,n,en,lie,,,abstract noun example,23
+ሑልሉ,,adj,en,true,,,abstract noun example,23
+ከፍቲ,,adj,en,sad,,,abstract noun example,23
+ኪታብ ጋር,kitab gar,phrase,en,magicians,,,collocation with gar,24
+አሚር ጋር,amir gar,phrase,en,palace (royal family),,,collocation with gar,24
+ፋል ጋር,fal gar,phrase,en,fortune tellers residence,,,collocation with gar,24
+አሺር ጋር,ashir gar,phrase,en,religious education (evening),,,collocation with gar,24
+ቢላሸ ጋር,bilash gar,phrase,en,empty and hollow grave,,,collocation with gar,24
+ደርቢ ጋር,derbi gar,phrase,en,house for newly married couple,,,collocation with gar,24
+ጌይ ጋር,gey gar,phrase,en,house built in Harari style,,,collocation with gar,24
+ጢት ጋር,tit gar,phrase,en,small room for children in Harar,,,collocation with gar,24
+አፎቻ ጋር,afocha gar,phrase,en,place to attend afocha (wedding/funeral),,,collocation with gar,24
+አዳ ጋር,ada gar,phrase,en,museum where artifacts displayed,,,collocation with gar,24
+ሙጉዳን ሙጉድ,muguadn mugud,idiom,en,"burnt, irreparable",,,word repeated for emphasis,25
+ጊሊባን ጊሊብ,giliban glib,idiom,en,"on kneel, surrender",,,word repeated for emphasis,25
+ሹሩፋን ሹሩፍ,shurafan shuruf,idiom,en,"chipped, on edge",,,word repeated for emphasis,25
+ገርባን ገርብ,graban grab,idiom,en,shared in half,,,word repeated for emphasis,25
+ቡራን ቡር,buran bure,idiom,en,"spotted, marked",,,word repeated for emphasis,25
+ኤቀዳን ኤቀድ,equdan eqed,idiom,en,face to face,,,word repeated for emphasis,25
+ቢሪጃን ቢሪጅ,birijan birij,idiom,en,"confused, restless",,,word repeated for emphasis,25
+ቡጡሳን ቡጡስ,butusan butus,idiom,en,patched and matched,,,word repeated for emphasis,25
+ጡቡቃን ጡቡቅ,tubqan tubuq,idiom,en,"chained, congested",,,word repeated for emphasis,25
+ቁጫን ቁጭ,quchan quch,idiom,en,"torn apart, miserable",,,word repeated for emphasis,25
+ነጪሕ,,adj,en,white,ነጪህ ነጪህ ጣያች ዲጁ,The white sheep arrived,plural emphatic collocation ነጪሕ ነጪሐች,25
+ጠይ,,adj,en,black,ጠይጠያች አፍሪካች ገበኡ,The black African left,plural emphatic collocation ጠይ ጠያች,25
+የገሲ,,n,en,shroud,የገሲ የገሲያቸ የሮሕቀና,The shroud must be away,plural emphatic collocation የገሲ የገሲያች,25
+ሙሉሕ,,adj,en,chosen,ሙሉሕ ሙሉሐቹ አሌጡዩ,The chosen are picked,plural emphatic collocation ሙሉሕ ሙሉሓች,25
+ጉደር,,adj,en,tall,ጉዶር ጉዶራች ይትኸሻሉ,The talls are wanted,plural emphatic collocation ጉዶር ጉዶራች (spelled ጉዶር in collocation),25
+ኣ,-a,conj,en,connector suffix joining two nouns,አጋራ ወረም,,falls at end of first noun (agra waram),26
+ዋ,wa,conj,en,and (connector),,,main Harari connector,26
+ም,-m,conj,en,connector,መትዋኸብሌም መሴማሌም ይዲጁ ናር።,They would come for buying and selling.,suffixed to each noun without wa,26
+አትዋድዲ,,n,en,preposition,,,grammatical term (Qoram),26
+አትዋቅሪ,,n,en,conjunction,,,grammatical term (Qoram),26
+ሱም,,n,en,noun,,,grammatical term,26
+ሱም ሒጋኝ,,n,en,pronoun,,,grammatical term,26
+ሱም ደበላች,,n,en,adjective,,,grammatical term (also ሱም ደበል),26
+አገራ ወረም,agra waram,phrase,en,shield and spear,,,compound with -a connector,27
+ጋራ አባት,gara abat,phrase,en,house and compound,,,compound with -a connector,27
+አዋ አይ,awa ay,phrase,en,father and mother,,,compound with -a connector,27
+ቃማ በሰር,qama baser,phrase,en,blood relatives,,,compound with -a connector,27
+ዲቤታ ቀላም,debeta qalm,phrase,en,ink and pen,,,compound with -a connector,27
+ሩሓ ቀልቢ,ruha qulbi,phrase,en,heart and spirit,,,compound with -a connector,27
+ኤሔራ ኤቀድ,ehera eqed,phrase,en,one after another,,,compound with -a connector,27
+˜%ናገለr,ina geleb,phrase,en,in gliapse,,,compound with -a connector; contains unreadable glyph; English as printed,27
+አቦቻ ኢዶች,abocha edoch,phrase,en,male and female,,,compound with -a connector,27
+አፋ ኢጂ,afa iji,phrase,en,hand to mouth,,,compound with -a connector,27
+ቤ,be,prep,en,"in, on, by, with, at",,,postposition,28
+ሌ,le,prep,en,"to, for",ኡሮሞያች ዋ ሶማሊያችሌ የሲሞሆል።,They sell it for Oromos and Somalese.,postposition; also possessive (p.12),28
+ባሕ,bah,prep,en,"with, together",,,postposition / connector,28
+ሒሳቤ,hisbe,prep,en,approximately,,,"postposition; also written ሒሰብ ቤ (hisab be) 'about, approximately' p.29",28
+ማቤይናቤ,mabeiynabe,prep,en,"between, and",አሀድ ደርማ ሙጋድ ዋ ቀሃት ሙጋድ ማቤይናቤ ደድ ሐል ጊር…,If there is intimacy between young mugad and girl mugad…,postposition,28
+መዉጣእ መርገገብሌ,Mawta margegeb le,phrase,en,get out and get back,,,two nouns joined by postposition le only,30
+ኢማን,eman,conj,en,or,ገበታ ኢማን ሳሕናቤ ይሰቦሖል።,They serve it in bowl or plate.,disjunction,31
+ኢማኑም,immanu,conj,en,or,ጢራዞው ሐይ ኢማኑም በረድ ሚይቤ ይሰበራል።,He quenches his thirst with milk or water,disjunction,32
+ዜ,ze,,en,possessive suffix,ዊጅነትዜዋ አል ኢቆትዜ ቤ ዚዲጃ,Due to her youth age and inexperience…,,31
+ሐረግ,,n,en,clause,,,chapter title term,33
+ሳል,sal,conj,en,while,ዩሩጥሳልቀዳ ዩድቃል::,He falls while he runs.,older 'while' morpheme (first half of 20th c. texts),33
+ኢሰ,ess,conj,en,while,,,conjunction turning copula sentences with hal/ta into while clauses,33
+ናር,nar,,en,,,,listed among 'while' clause markers; meaning not separately given,33
+ኢሳል,is-sal,conj,en,while,,,is + sal combined; widespread in modern Harari (Wagner),34
+ኪል,kil,conj,en,while,,,cannot be connected with copula (Wagner),34
+ታ,ta,v,en,,,,copula,34
+ኢንታ,inta,v,en,"it is, he is",,,copula; inta clause expresses being and presence,36
+የሲማዛሊንታ,yasimazalinta,,en,that is what he sells,,,inta clause,36
+ዩቁጫጪዛሊንታ,yeqachach zalinta,,en,he who cuts in and pieces,,,inta clause; English placement after sentence is ambiguous,36
+አምሪ ኢሾውት,,n,en,jussive verb (imperative),,,grammatical term,38
+ሲበር,sebiar,v,en,you break,አኻኽ ሲበር,You break.,"simple imperfect jussive (imperative), 2nd masc.",38
+ተሰበር,tasbar,v,en,she breaks,አዜ/ ሒያ ተሰበር,She breaks.,"simple imperfect jussive, 3rd fem.",38
+የስበር,yasbar,v,en,he breaks,አዞ/ሑዋ የስበር,He breaks.,"simple imperfect jussive, 3rd masc.",38
+ሲበሪ,seberi,v,en,you break (female),አኻሽ ሲበሪ,You break (female).,"simple imperfect jussive, 2nd fem.",38
+ኢምራን ሰጥ,,phrase,en,give order,,,,38
+ቲሰብራኽ,tisabrakh,v,en,,አኻኽ ቲሰብራኽ ሒደገ።,,compound imperfect jussive (permission) of ሲበር break; 2nd masc. (subject አኻኽ),39
+ቲሰብራት,tesabrat,v,en,,አዜ/ሒያ ቲሰብራት ተሕደግ።,,compound imperfect jussive (permission) of ሲበር break; 3rd fem. (subject አዜ/ሒያ),39
+ይስብራል,yesabral,v,en,,አዞ/ሑዋ ይሰብራል ይሕደግ።,,compound imperfect jussive (permission) of ሲበር break; 3rd masc. (subject አዞ/ሑዋ); example spells ይሰብራል,39
+አልኹንቲ,,n,en,negation,,,grammatical term,39
+ሜእ,,,en,no,,,negative word,39
+ሜእሜእ,,,en,"no, no",,,negative word,39
+ሐሸእ,,,en,never,,,negative word; alignment of English list to Harari words approximate,39
+ኡሩሰዞ አበድ,,phrase,en,not at all; never and ever,,,negative expression; alignment of English list to Harari words approximate,39
+ዘይ,zay,,en,negative prefix,,,negative marker on nouns and verbs,39
+አይ,ay,,en,negative prefix,,,negative marker; with simple imperfect forms negative jussive (p45),39
+ይ...ም,ye…m,,en,negative circumfix,,,negative marker,39
+ይ...ሜል,ye…mel,,en,negative circumfix,,,negative marker,39
+አልተኙም,altegnum,v,en,I am not,አን አልተኙም,I am not,"negative of ተና (be), 1st sg.",41
+አልተናም,altenam,v,en,we are not,እናች አልተናም።,we are not.,"negative of ተና (be), 1st pl.",41
+አልተኹም,altekhum,v,en,you are not,አኻኽ አልተኹም።,You are not.,"negative of ተና (be), 2nd sg. masc. and 2nd pl.",41
+አልተሹም,alteshum,v,en,you are not (f),አኻሸ አልተሹም።,You are not.,"negative of ተና (be), 2nd sg. fem.",41
+አልታም,altam,v,en,,ማሒር ኡሰታድ አልታም።,,"negative of ተና (be), 3rd sg. (used with masculine subject in examples)",41
+አልቴም,altem,v,en,,ማሊካ ነርሲ አለቴም።,,"negative of ተና (be), 3rd sg. (used with feminine subject in examples; example spells አለቴም)",41
+አልተዩም,,v,en,,,,"negative of ተና (be), 3rd pl.",41
+አሻ,asha,v,en,did,,,"book: ""asha 'did'""; used in idioms; also listed p41",50
+ኤላኙም,,v,en,I haven’t,,,"negative of ""to have"" (ሐለና), 1st sg.",42
+ኤላናም,,v,en,we haven’t,,,"negative of ""to have"", 1st pl.",42
+ኤላኹም,,v,en,you haven’t,,,"negative of ""to have"", 2nd sg. and 2nd pl.",42
+ኤልሹም,,v,en,you haven’t,,,"negative of ""to have"", 2nd sg. (listed second; likely fem.)",42
+ኤላም,,v,en,he has not,,,"negative of ""to have"", 3rd sg. masc.",42
+ኤሌም,,v,en,she has not,,,"negative of ""to have"", 3rd sg. fem.",42
+ኤለዩም,,v,en,they haven’t,,,"negative of ""to have"", 3rd pl.",42
+ኢኸሹሜኽ,,v,en,I don’t want,,,"negative of want/need, 1st sg.",42
+ነኸሹሜና,,v,en,we don’t want,,,"negative of want/need, 1st pl.",42
+ቲኸሹሜኽ,,v,en,you don’t want,,,"negative of want/need, 2nd sg. masc.",42
+ቲኸሹሜሸ,,v,en,you don’t want,,,"negative of want/need, 2nd sg. fem. (book label ""(t)"")",42
+ቲኸሹሜኹ,,v,en,you don’t want,,,"negative of want/need, 2nd pl.",42
+ይኸሹሜል,,v,en,he doesn’t want,,,"negative of want/need, 3rd sg. masc.",42
+ቲኸሹሜት,,v,en,she doesn’t want,,,"negative of want/need, 3rd sg. fem.",42
+ይኸሹሜሉ,,v,en,they don’t want,,,"negative of want/need, 3rd pl.",42
+ቀር,qur,n,en,singular,,,grammatical term,42
+በጂሕ,bejih,n,en,plural,,,"grammatical term; also spelled በጃይሕ, በጂህ",42
+አሐድታኝ ሩሙድ,,n,en,first person,,,grammatical term (row label in paradigm table),42
+ኮኡታኝ ሩመድ,,n,en,second person,,,grammatical term (row label in paradigm table),42
+ሺኢሶታኝ ሩሙድ,,n,en,third person,,,grammatical term (row label in paradigm table),42
+ሩሙድ,,n,en,person (grammatical); pronoun,,,"""pronoun in persons ሩሙድ""",44
+አይዲለገ,ay deleg,v,en,,,,"negative of ""work"" with prefix ay-",42
+ዘይዲለገ,zey deleg,v,en,,,,"negative of ""work"" with prefix zey-",42
+ይደልጉሜል,yedelgumel,v,en,,,,"negative of ""work"" with ye-...-mel",42
+መድለግ,,v,en,to work,,,"infinitive; section ""Verb work negative""",43
+መትሔበር,,v,en,to request,,,infinitive,44
+መሔለድ,,v,en,to complete,,,infinitive,44
+መሌጠ,,v,en,to walk,,,infinitive,44
+መምሐጥ,,v,en,to strike,,,infinitive,44
+መቄቀል,,v,en,to mention,,,infinitive,44
+አኸ ወቅቲ,akha weqti,n,en,present (tense),,,grammatical term,45
+ሑሉፍ ዛየወቅቲ,,n,en,past (tense),,,grammatical term,45
+ኤትገበሉሜኽ,etegablumekh,v,en,,,,"negative present, 1st person (recapitulation table, no English meanings given)",45
+ኒለምዱሜና,nelemdumena,v,en,,,,"negative present, 1st person (recapitulation table, no English meanings given)",45
+አልቲጌበልኹም,altegebulkhum,v,en,,,,"negative past, 1st person (recapitulation table, no English meanings given)",45
+አልለመድኹም,allemed khum,v,en,,,,"negative past, 1st/2nd person (listed twice) (recapitulation table, no English meanings given)",45
+ቲትጌበሉሜኽ,titgeblumekh,v,en,,,,"negative present, 2nd person (recapitulation table, no English meanings given)",45
+ቲለምዱሜሸ,tileemedumesh,v,en,,,,"negative present, 2nd person (recapitulation table, no English meanings given)",45
+ቲለምዱሜኽ,titgebelumekh,v,en,,,,"negative present, 2nd person; romanization does not match Ethiopic (recapitulation table, no English meanings given)",45
+ቲተጌበሉሜሽ,titgebelumesh,v,en,,,,"negative present, 2nd person (recapitulation table, no English meanings given)",45
+አልቲጌበልሺም,allegebel shirm,v,en,,,,"negative past, 2nd person (recapitulation table, no English meanings given)",45
+አልለመዳኺም,alemedkhim,v,en,,,,"negative past, 2nd person (recapitulation table, no English meanings given)",45
+አለመድሺም,alelmadshim,v,en,,,,"negative past, 2nd person (recapitulation table, no English meanings given)",45
+ይለምዱሜል,yelemdumel,v,en,,,,"negative present, 3rd person (recapitulation table, no English meanings given)",45
+ቲለምዱሜት,tiselemdumet,v,en,,,,"negative present, 3rd person (recapitulation table, no English meanings given)",45
+አልለመዱም,allemidum,v,en,,,,"negative past, 3rd person (recapitulation table, no English meanings given)",45
+አይሲበር,aysebar,v,en,,አዞ (ሑዋ) አይሲበር። አሐድ ኢንጪም ኒኸሹሜና።,,negative jussive with prefix ay- (simple imperfect),45
+አትሲበር,atsebar,v,en,,ሐዬ ቁሉኡ አትሲበር፡ አሹራሌ ናርደሐና።,,negative jussive with prefix ay- (simple imperfect),45
+አይቂበር,ayqebar,v,en,,አፎቻቤ ዚሞታው አይቂበርማ ያጮሖል፡ ይቀበሮሜል።,,negative jussive with prefix ay- (simple imperfect),45
+ዘይፊረካ,zeyferka,,en,,መርፊ መጦራ ዚይፊረክ ሚን ቲላሐኸ?,,negative with prefix zay-,45
+ዘይኹን,zaykhun,,en,,ሺኢሽቲ ቢላይ ሐረት ዘይኹን ሐጃሌ አቲጬነቅ፡,,negative with prefix zay-,45
+ዘይኢመና,zayemna,,en,,አሐድ ዘዩቃማ ዘይኢማናባሕ ይሊጣል። ሚንጬነቄኸ?,,negative with prefix zay-,45
+ይፈርኩሜል,yeferkamel,v,en,,አስታዝ ፈረንሳዊ ሲናን ይፈረኩሜል (አተጬንቃ),,simple imperfect negation (contradiction or rejection),45
+ይሺምቁሜል,yeshemiqumeh,v,en,,አትሔብራ አሐድሺኢም ይሸምቁሜል። (ይምደኻል),,simple imperfect negation (contradiction or rejection),45
+ይጠወሩሜል,yettawaru mel,v,en,,መሰናንቤ: መትካሐለቤ ይጣወሩሜል። (መጢዞኻነ),,simple imperfect negation (contradiction or rejection),45
+አልዲጃም,al dijam,v,en,,አሐዱ ገረብቤም ኡሰእ አልዲጃም፡ ኒቅበዮሆና።,,negative with prefix al- and suffix -m,46
+አልበለኣም,al blam,v,en,,ፊዝቤ አሞሴው ሐንጉር አልበለኣም፡ ይኚኢቤሐል።,,negative with prefix al- and suffix -m,46
+አልከተባም,al katabm,v,en,,ሱምሌ መትጌበል ቢላይ አልከተባም፡ አልደለጋም።,,negative with prefix al- and suffix -m,46
+አለአሴማም,al asemam,v,en,,መጋላቤ ይቂጭማም! ዛጩውቤ አለሴማም። አተትሔብራ።,,negative with prefix al- and suffix -m,46
+ይቂሕሪሳል,yikihursal,v,en,while he guards,,,"""while"" form with -s- (per one researcher)",46
+ይቂሐሪዛል,,v,en,while he guards,,,"""while"" form with -za- (per another researcher)",46
+ዛል,zal,,en,while (clause marker),,,"-zal form of ""while""; book concludes zal is the attested form",46
+ሳል,sal,,en,while (clause marker),,,"-sal form of ""while"" (Cerulli); not confirmed by speakers per author",46
+ያሺዛል,yashiza,v,en,,,,"""while"" form (-zal); no English meaning given",46
+የሲምዛል,yasemizal,v,en,,,,"""while"" form (-zal); no English meaning given",46
+ይዚሕቢዛል,yezibizal,v,en,,,,"""while"" form (-zal); no English meaning given",46
+ታሻዛት,tashizat,v,en,,,,"""while"" form (-zal (fem.)); no English meaning given",46
+ይሊጥሳል,illitsal,v,en,,,,"""while"" form (-sal); no English meaning given",46
+የሩጥሳል,yirutsal,v,en,,,,"""while"" form (-sal); no English meaning given",46
+ዩቂሕሪሳል,yiqirsal,v,en,,,,"""while"" form (-sal); no English meaning given",46
+ይልሳል,yilsal,v,en,,,,"""while"" form (-sal); no English meaning given",46
+ይጊዘሚሳል,yigizmisal,v,en,,,,"""while"" form (-sal); no English meaning given",46
+ይርገብጊሳል,yrgabgesal,v,en,,,,"""while"" form (-sal; ይርገብጊዛል (yirgabgi zal) also cited); no English meaning given",46
+የትሒብሪሳል,yithibresal,v,en,,,,"""while"" form (-sal); no English meaning given",46
+ወሬግ ሲናን,,n,en,idiom; idioms,,,also spelled ወሬይግሲናን,47
+ዚምቢጣሂር,zimbitahir,idiom,en,over cry / murmuring,,,literal: clean fly,48
+ከርሲ ኡን,karsi unn,idiom,en,stubborn / adamant,,,literal: stone stomach,48
+ቀርዋ ቀናዋ አጫ,qurwa qenwa acha,idiom,en,"rude, pitiful / smearing",,,literal: develops horn & tail,48
+አፋ ኢጂ,afa igi,idiom,en,insufficient / inadequate,,,literal: mouth and hand,48
+ፈስዞው ዘይቃጥሪ,faszow zeyqatri,idiom,en,gossiper / back biter,,,literal: does not hold his fart,48
+ሚራቅ ዚወሐጣ,miraq zewhata,idiom,en,mature / calm,,,literal: swallow spit,48
+አይ ዚወለዳ ኩትቤ,ay ziwedta kutbe,idiom,en,"naked, undressed",,,literal: naked as born,48
+አንገት አቃናና,anget aqanana,idiom,en,"in confidence, arrogantly",,,literal: erect neck,48
+አፈር ወናግ,afar wanag,idiom,en,strong looking / paper tiger,,,literal: lion of soil,48
+ኢን ገለብ,ina geleb,idiom,en,instantly / immediately,,,literal: in glimpse,48
+ኢና ኡዙን ዘሌላ,ina uzun zelela,idiom,en,negligent / blinded,,,literal: without eye and ear,48
+ዮመል ኸሚሰ ዮምዚ/ዚኻነሌው,yomal khamis yom zekhanew,idiom,en,illegally obtained or gained wealth,,,literal: Thursday as his day,48
+ኡፍ ለሐዳ,uff lahanda,idiom,en,became wealthy,,,literal: hold nose,48
+ቀጪን ዱፍ,quchin duf,idiom,en,evil spirit,,,literal: light wind,48
+ኡሩሰ ጌይ,,idiom,en,to the head,,,collocation: noun+noun (ኡሩስ + ጌይ),49
+ጋር ወለዲ,,idiom,en,adopted,,,collocation: noun+noun,49
+ከርሲ ሙሉእ,,idiom,en,pregnant,,,collocation: noun+noun,49
+ጋር ገበአ,,idiom,en,retired,,,collocation: noun+verb,49
+ጣሳመሐጣ,,idiom,en,bankrupted,,,collocation: noun+verb (ጣሰ + መሐጣ),49
+አሕሊወኸበ,,idiom,en,affiliated,,,collocation: noun+verb (አሕሊ + ወኸበ),49
+ሲናን ዊቃቀጣ,,idiom,en,hair splitter,,,collocation: noun+adjective (ሲናን + ወቃቀጠ),49
+ፊት ወኻኸባ,,idiom,en,pretender,,,collocation: noun+adjective (ፊት + ወኻኸበ),49
+ኒቢ ሰደዳባ,,idiom,en,rude,,,collocation: noun+adjective (ነቢ + ሰዳደባ),49
+ሐረቅ,harq,n,en,connection,,,"core word in idioms; book: ""perhaps meant connection""",49
+ሐረቅ ዘሌላ,haraq zelela,idiom,en,without support,,,idiom with core word ሐረቅ,49
+ሐረቅ ገዛአ,haraq gezaa,idiom,en,joined friend,,,idiom with core word ሐረቅ,49
+ሐረቅዞሐጪሪንታ,haraqzo hachernta,idiom,en,in limitation,,,idiom with core word ሐረቅ,49
+አራት,arat,n,en,tongue,,,core word implying talkativeness in idioms,49
+አራተኛ,aratagna,idiom,en,"aggressive, talkative",,,idiom with core word አራት,49
+አራት ስባሕ,sabah arat,idiom,en,noisy and talkative,,,"idiom with core word አራት; book English ""talk a live""",49
+አራት መሻሕ,arat mashah,idiom,en,noisy and offending,,,idiom with core word አራት,49
+ደው ቀናዋ,dew qenawa,idiom,en,unsteady,,,literal: goat tail,50
+ደው አራት ዞላአ,dew aratzala,idiom,en,talkative / does not attend,,,goat idiom,50
+ደው ቀር,dew qur,idiom,en,"sharp, strong and alert",,,goat idiom,50
+ኢንጪገር ዘሌላ,inn chiger zelela,idiom,en,shameless,,,literal: without eyebrow,50
+አንጪገር ዚሼላዳ,inn chiger zeshelda,idiom,en,smart and confronting,,,eyebrow idiom,50
+ሐርዳ,,n,en,foot step,,,,50
+ሐረዳው ዚሐፈሶ,hardaw zehafeso,idiom,en,"untraceable, unsteady",,,foot step (ሐርዳ) idiom,50
+ሐርዳ ነጭህ,harda nechih,idiom,en,"unfortunate, unlucky",,,foot step (ሐርዳ) idiom,50
+ሐረዳ ሩጣ,harda ruita,idiom,en,"fortunately, lucky, with good omen",,,foot step (ሐርዳ) idiom,50
+ከርሲ ኡን,kersi un,idiom,en,"cruel, unkind",,,"stomach idiom; cf. p48 ""stubborn/adamant""",50
+ከርሲ ደረቅ,kersi dereq,idiom,en,in constipation,,,stomach idiom,50
+ከርሲ መልቃለቅ,kersi melqaleq,idiom,en,the last child,,,stomach idiom,50
+አፈር ቀብቀብ አሻ,afar qeb qeb ash,idiom,en,got angry (in fury),,,"idiom with አሻ ""did""",50
+ኡፍጪለቅ አሻ,uf chelleq asha,idiom,en,fool oneself,,,"idiom with አሻ ""did""",50
+ኡዙንዞቤ ከሳ ዛረዳ,uzunzo be kasa zarada,idiom,en,doesn’t hear or listen,,,passive verb idiom (irreversibility),50
+ኩድዘቤ ቅንጪ ዚበቀለቤው,kudzo be qinchi zebeqalebew,idiom,en,merciless,,,passive verb idiom,50
+ኡዙን ዚነዳላ,Uzun zine dila,idiom,en,known / popular,,,passive verb idiom,50
+ሲን ደዋ,sin dewa,idiom,en,meat as to cure teeth,,,idiom with human body word,51
+ጪን ፈታሐ,chin fetaha,idiom,en,"tricky, cheater",,,idiom with human body word,51
+አፍቤ ዘዩጮ,afebe zeyucho,idiom,en,insult,,,idiom with human body word,51
+አጂ ሐሪር,igi harir,idiom,en,"grabbing, left full",,,idiom with human body word,51
+መቀጡ,meqetu,n,en,the sauce,,,symbolizes limit in idioms,51
+መቀጡቤ ዚገደራ,meqetube zegedera,idiom,en,troublesome,,,idiom with መቀጡ (sauce),51
+መቀጡ ሰቀላ,meqetu seqela,idiom,en,prepare food,,,idiom with መቀጡ (sauce),51
+መቀጡ አሸቲ,medqetu ashti,idiom,en,made meal,,,idiom with መቀጡ (sauce),51
+ጊር,gir,conj,en,when; if,,,conditional clause marker with -ma,53
+ሳአ,sa,conj,en,when,,,"conditional clause marker; also spelled ሰአ, ሳኣ",53
+እስ...ቤሔርሌ,iss…beherle,conj,en,"after, when",,,clause frame following ma clause,54
+ሐረግ,,n,en,clause; main (principal) clause,,,grammatical term,54
+ኡኑስ ሐረግ,,n,en,subordinate clause,,,"grammatical term; also ይትሬገዚሐረግ, ኡኑሰ ሐረግ",54
+ሙልሉእሲናን,,n,en,sentence; complete sentence,,,"grammatical term (p54, p66)",66
+ተሔረጎ,tahirego,v,en,took counsel,አፎቻቤ ተሔረጎ,,example sentence spells ተሄረገማ,55
+ኢሰ አሀድ ጊር,,adv,en,sometimes,,,expresses frequency; example spells አሰ አሐድ ጊር,57
+አትዋቅሪ,,n,en,connector; conjunction,,,grammatical term (p60-61),60
+ቤ,be,conj,en,so that; in order that,,,subordinating conjunction in ma clauses,60
+ቤቀድ,,n,en,past,,,tense term,64
+አኸ,akha,n,en,present,,,tense term,64
+አትሐሪ,,n,en,future,,,tense term,64
+አው,,n,en,subject; actor,,,grammatical term (also ኣው),65
+ኢሾውት,,n,en,verb,,,grammatical term,65
+የጦወሪ,,n,en,object; receiver of action,,,grammatical term (table spells ይጦውሪ),65
+ኢሾውት ሐለት,,n,en,predicate,,,grammatical term,65
+ባይቲ ጩቅቲ,,n,en,word,,,grammatical term,66
+ሊጂ,liji,n,en,boy,ሊጂ ኪታብ ይቀራል,The boy reads a book.,,67
+ጌይ,gey,n,en,Harar,ጌይ አሐድ ጊዲር መጋላንቴ,Harar is big city.,name of the city,67
+አይኸ,aykha,n,en,your mother,አይኸ ኹድራ ወኸበቲ,Your mother bought fruits.,,67
+ወኸበቲ,wakhabti,v,en,she bought; purchased,አይኸ ኹድራ ወኸበቲ,Your mother bought fruits.,also spelled ወኸብቲ in the text,67
+አዚያች,aziyach,pron,en,they,አዚያች ኹድራ በለኡ,They ate fruits.,,67
+በለኡ,beleu,v,en,they ate,አዚያች ኹድራ በለኡ,They ate fruits.,,67
+አን,an,pron,en,I,አን ሉኽ ኢከትባኽ,I write letter.,,67
+ኢከትባኽ,ikatbakh,v,en,I write,አን ሉኽ ኢከትባኽ,I write letter.,also written ኢኸትባኽ in the text,67
+ኢንታ,inta,v,en,it is; being (copula),ጋምበሪ ሐጨር ኢንታ,The door is short.,helping verb (copula); Leslau: 'copula inta (it is)',67
+ኢንቴ,inte,v,en,"is (copula, feminine subject)",አባዮ ሲናናም ኢንቴ,The woman is talkative.,form of inta,67
+ናራ,nara,v,en,"was (verb of existence, past)",መሪኜ ኢዴቤ ናራ,My friend was here.,helping verb,67
+ሐል,hal,v,en,there is; is present (verb of presence),ነደባቤ ከሊም ኑጡፍቤ ሐል,There is carpet spread on nedeba.,helping verb; marks present tense (p.80),67
+መሪኜ,meregne,n,en,my friend,መሪኜ ኢዴቤ ናራ,My friend was here.,,68
+ኡስታዝ,stuz,n,en,teacher,አን ኡስታዝ ኢንተኝ,I am a teacher.,also spelled ኡሰታዝ (p.80),68
+ኢንተኝ,,v,en,"am (copula, I)",አን ኡስታዝ ኢንተኝ,I am a teacher.,,68
+ኢራዜ,eraze,n,en,my cloth,ኢራዜ አኸኽዳቤ ሐል,My cloth is with you.,,68
+ቀለጫች,,n,en,children,ቀለጫች ይትፌቀራሉ,The children play.,,68
+ይትፌቀራሉ,,v,en,they play,ቀለጫች ይትፌቀራሉ,The children play.,,68
+አው,,n,en,subject (grammar),,,grammatical term (Qoram),68
+ኢሾውት ሐለት,,n,en,predicate (grammar),,,grammatical term (Qoram),68
+ተኝ,tegn,v,en,be (copula; I),,,"copula paradigm, subject I",69
+ተና,tena,v,en,be (copula; we),,,"copula paradigm, subject we",69
+ተኽ,tekh,v,en,be (copula; you (male)),,,"copula paradigm, subject you (male)",69
+ተሽ,tesh,v,en,be (copula; you (female)),,,"copula paradigm, subject you (female)",69
+ተኹ,tekhu,v,en,be (copula; you (plural)),,,"copula paradigm, subject you (plural)",69
+ታ,ta,v,en,be (copula; he),,,"copula paradigm, subject he",69
+ቴ,te,v,en,be (copula; she),,,"copula paradigm, subject she",69
+ተዩ,teyu,v,en,be (copula; they),,,"copula paradigm, subject they",69
+ሐልኹ,halkhu,v,en,be present (verb of presence; I),,,"hal paradigm, subject I",69
+ሐልና,halena,v,en,be present (verb of presence; we),,,"hal paradigm, subject we",69
+ሐልኺ,halkhi,v,en,be present (verb of presence; you (male)),,,"hal paradigm, subject you (male)",69
+ሐልሺ,halshi,v,en,be present (verb of presence; you (female)),,,"hal paradigm, subject you (female)",69
+ሐሉ,halu,v,en,be present (verb of presence; you (plural); they),,,"hal paradigm, subject you (plural); they",69
+ሐል,hal,v,en,be present (verb of presence; he),,,"hal paradigm, subject he",69
+ሐልቲ,halti,v,en,be present (verb of presence; she),,,"hal paradigm, subject she",69
+ናርኹ,narkhu,v,en,"was/were (verb of existence, past; I; you (plural))",,,"nara paradigm, subject I; you (plural)",69
+ናርና,narna,v,en,"was/were (verb of existence, past; we)",,,"nara paradigm, subject we",69
+ናርኺ,narkhi,v,en,"was/were (verb of existence, past; you (male))",,,"nara paradigm, subject you (male)",69
+ናርሺ,narshi,v,en,"was/were (verb of existence, past; you (female))",,,"nara paradigm, subject you (female)",69
+ናራ,nara,v,en,"was/were (verb of existence, past; he)",,,"nara paradigm, subject he",69
+ናርቲ,narti,v,en,"was/were (verb of existence, past; she)",,,"nara paradigm, subject she",69
+ናሩ,naru,v,en,"was/were (verb of existence, past; they)",,,"nara paradigm, subject they",69
+ኢሾውት,,n,en,verb (grammar),,,grammatical term,69
+ሲቸ,secha,v,en,drink,,,,69
+አሴነና,asenena,v,en,spoke; speak,,,,69
+ኢስቻኽ,esechakh,v,en,I drink,,,present (imperfect) of ሲቸ,70
+ኒሰቻና,nisechana,v,en,we drink,,,present (imperfect) of ሲቸ,70
+ቲሰቻኽ,tisechakh,v,en,you drink,,,present (imperfect) of ሲቸ; 2nd person sg. (-akh),70
+ቲሰቻሸ,tisechash,v,en,you drink,,,present (imperfect) of ሲቸ; 2nd person sg. (-ash),70
+ቲሰቻኹ,tisechakhu,v,en,you drink (plural),,,present (imperfect) of ሲቸ,70
+ይሰቻል,yesechal,v,en,he drinks,,,present (imperfect) of ሲቸ,70
+ቲሰቻት,tisechat,v,en,she drinks,,,present (imperfect) of ሲቸ,70
+ይሰቻሉ,ycsechalu,v,en,they drink,,,present (imperfect) of ሲቸ; romanization as printed,70
+አሲናኽ,asenakh,v,en,I speak,አን ጌይ ሲናን አሲናኽ።,,present of አሴነና,70
+ነሲናና,nesinana,v,en,we speak,እናች ጌይ ሲናን ነሲናና።,,present of አሴነና,70
+ተሲናኽ,tasenakh,v,en,you speak (male),አኸኽ ጌይ ሲናን ተሲናኸ።,,present of አሴነና,70
+ተሲናሽ,tasinash,v,en,you speak (female),አኻሸ ጌይ ሲናን ተሲናሽ።,,present of አሴነና,70
+ተሲናኹ,tasinakhu,v,en,you speak (plural),አኸኻች ጌይ ሲናን ተሲናኹ።,,present of አሴነና,70
+የሲናል,yasinal,v,en,he speaks,ሑዋ ጌይ ሲናን የሲናል።,,present of አሴነና,70
+ተሲናት,tasinat,v,en,she speaks,ሒያ ጌይ ሲናን ተሲናት።,,present of አሴነና,70
+የሲናሉ,yesinalu,v,en,they speak,አዚያች ጌይ ሲናን የሲናለ።,,present of አሴነና,70
+ለከም ኢላኸ,lakam ilakh,v,en,I approach,አን አኻኸገረብ ለከምኢላኽ።,,compound verb with preverb ለከም,71
+ለከም ኒላና,lakam nilana,v,en,we approach,ኢናች ጋርኾ ለከምኒላና።,,compound verb with preverb ለከም,71
+ለከም ቲለኽ,lakam tilakh,v,en,you approach,አኻኽ ኢናች ገረብ ለከም ቲላኽ,,compound verb with preverb ለከም,71
+ለከም ቲላሸ,lakam tilash,v,en,you approach,አኻሽ አዜ ገረብ ለከምቲላሸ,,compound verb with preverb ለከም,71
+ለከም ቲላኹ,lakm tilakhu,v,en,you approach,አኸኻች ኢናች ፎኝ ለከምቲላኹ,,compound verb with preverb ለከም,71
+ለከምይላል,lakam yilal,v,en,he approaches,አዞ አዜፎኝ ለከም ይላል,,compound verb with preverb ለከም,71
+ለከም ቲላት,lakem tilat,v,en,she approaches,አዜ አዞገረብ ለከምቲላት,,compound verb with preverb ለከም,71
+ለከም ይላሉ,lakamyilalu,v,en,they approach,አዚያች ኢናች ገረብ ለከም ይላሉ,,compound verb with preverb ለከም,71
+ይነሳል,yenesal,v,en,he takes,,,basic verb ነሰአ; tense label: present simple,71
+ቲነሳት,tinasat,v,en,she takes,,,basic verb ነሰአ; tense label: present simple (f),71
+ቲነሳኽ,tinasakh,v,en,you take (m),,,basic verb ነሰአ; tense label: present,71
+ቲነሳሸ,tinasash,v,en,you take (f),,,basic verb ነሰአ; tense label: present future,71
+ኢናሳኽ,inasakh,v,en,I take,,,basic verb ነሰአ; tense label: present,71
+ይነሳሉ,yenasalu,v,en,they take,,,basic verb ነሰአ; tense label: plural,71
+ቲነሳኹ,tinasakhu,v,en,you take (plural),,,basic verb ነሰአ; tense label: plural,71
+ኒነሳና,ninsana,v,en,we take,,,basic verb ነሰአ; tense label: plural,71
+ነሰአ,,v,en,take,,,basic verb,71
+ኢሾውት ጩቅቲ,,n,en,action word (grammar),,,grammatical term,71
+ባያ,baya,v,en,say,ሸተት ባያ,,compound-verb element (Bender),72
+አሻ,asha,v,en,do; make,ሐፍ አሸ,,compound-verb element; also spelled አሸ,72
+ሑሉፍ ኢላኽ,huluf ialakh,v,en,I pass,,,compound verb with preverb ሑሉፍ,73
+ሑሉፍ ኒላና,huluf nilana,v,en,we pass,,,compound verb with preverb ሑሉፍ,73
+ሑሉፍ ቲላኽ,huluf tilakh,v,en,you pass (m),,,compound verb with preverb ሑሉፍ,73
+ሑሉፍ ቲላሸ,huluf tilash,v,en,you pass (f),,,compound verb with preverb ሑሉፍ,73
+ሑሉፍ ቲላኹ,huluf tilakhu,v,en,you pass (pl),,,compound verb with preverb ሑሉፍ,73
+ሑሉፍ ይላል,huluf yelal,v,en,he passes,,,compound verb with preverb ሑሉፍ,73
+ሑሉፍ ቲላት,huluf telat,v,en,she passes,,,compound verb with preverb ሑሉፍ,73
+ሑሉፍ ይላሉ,huluf yalalu,v,en,they pass,,,compound verb with preverb ሑሉፍ,73
+የቂን አሸ,yeqin asha,v,en,confirm,,,,73
+የቂን አሸኽ,yoqin ashakh,v,en,I confirm,አን የቂን አሻኽ።,I confirm.,compound verb yeqin asha,73
+የቂን ናሻና,yoqin nashana,v,en,we confirm,ኢናች የቂን ናሸና።,We confirm.,compound verb yeqin asha,73
+የቂን ታሸኽ,yoqin fashakh,v,en,you confirm (m),አኸኽ የቂን ታሻክ።,You confirm.,compound verb yeqin asha; romanization as printed,73
+የቂን ታሻሽ,yoqin tashsh,v,en,you confirm,አኸሸ የቂን ታሻሸ።,You confirm.,compound verb yeqin asha; 2nd sg. feminine pronoun in example,73
+የቂን ታሸኹ,yoqin tashakhu,v,en,you confirm (pl),አኸኻች የቂን ታሻኹ።,You confirm.,compound verb yeqin asha; listed twice in table,73
+የቂን ያሸል,yoqin yashal,v,en,he confirms,ሑዋ የቂን ያሻል።,He confirms.,compound verb yeqin asha,73
+የቂን ታሸት,yoqin tashat,v,en,she confirms,ሒያ የቂን ታሻት።,She confirms.,compound verb yeqin asha,73
+የቂን ያሸሉ,yoqin yashalu,v,en,they confirm,አዚያች የቂን ያሻሉ።,They confirm.,compound verb yeqin asha,73
+አቂል,aqil,adj,en,smart,,,,74
+መኽና,,v,en,become,,,infinitive of ኻና,74
+አቂል ኡኹናኽ,aqil ikhunakh,v,en,I become smart,አን አቂል ኡኹናኽ።,I become smart.,compound verb with ኻና,74
+አቂል ነኹናና,aqil nikhunana,v,en,we become smart,ኢናች አቂልነኹኑና።,We become smart.,compound verb with ኻና,74
+አቂል ቱኹናኽ,aqil tikhunakh,v,en,you become smart,አኻኽ አቂል ቱኹናኽ።,You become smart.,compound verb with ኻና,74
+አቂል ቱኹናሽ,aqil tikhunash,v,en,you become smart (f),አኻሸ አቂል ቱኹናሽ።,You become smart.,compound verb with ኻና,74
+አቂል ቱኹናኹ,aqil tekhunakhu,v,en,you become smart (pl),አኻኻች አቂልቱኹናኹ።,You become smart.,compound verb with ኻና,74
+አቂል ዩኹናሉ,aqil yekhunal,v,en,he becomes smart,ሑዋ አቂል ዩኹናል።,He becomes smart.,compound verb with ኻና; table Ethiopic ends -ሉ but romanization and example have ዩኹናል,74
+አቂል ተኹናት,aqil tikhunat,v,en,she becomes smart,ሒያ አቂል ተኹናት።,She becomes smart.,compound verb with ኻና,74
+አቂል ይኹናሉ,aqil yekhunalu,v,en,they become smart,አዚያች አቂል ይኹናሉ ።,They become smart.,compound verb with ኻና,74
+ፈታህ ባያ,fetah baya,v,en,disappeared,አሕላችዞቤ ፈታህባያማ ሐረዌ ገባአ።,,compound verb,74
+ቁይ አሻ,quy asha,v,en,got angry,ኢመልማና ቁይ አሻ፡ ሒራትዞውም አበላ።,,compound verb,74
+ባጢል ኻና,batil khana,v,en,errored,ዛልአቃቤ ባጥል ኻና፡ አፎቻችዞባሕ ተቃበጣ።,,compound verb,74
+ሰጤው,seleuw,v,en,gave (it),አባ አሺን ሊጂሌ ሰጤው,The man gave shoes to the boy.,transitive verb; romanized setew in example,75
+ገፈሩልኝ,geferulugn,v,en,sent me,አዌ ወረቃ አንሌ ገፋሩሉኝ,My father sent me a letter.,transitive verb; example spells ገፋሩሉኝ,75
+አሺን,ashin,n,en,shoes,አባ አሺን ሊጂሌ ሰጤው,The man gave shoes to the boy.,object in example,75
+ወረቃ,wereqa,n,en,letter,አዌ ወረቃ አንሌ ገፋሩሉኝ,My father sent me a letter.,object in example,75
+አባ,aba,n,en,man,አባ አሺን ሊጂሌ ሰጤው,The man gave shoes to the boy.,,75
+አዌ,awe,n,en,my father,አዌ ወረቃ አንሌ ገፋሩሉኝ,My father sent me a letter.,,75
+የሰበር,yesber,v,en,,,,action verb conjugation table; 3rd person pronoun form (male/female),76
+መስበር,mesbar,v,en,,,,action verb conjugation table; infinitive (to + verb),76
+ሱቡር,subar,v,en,,,,action verb conjugation table; passive form ('ed' verb),76
+ቲሰብሩሜት,tesebrumet,v,en,,,,action verb conjugation table; present/future negative; second-row form,76
+የቁፍላል,yequflal,v,en,,,,action verb conjugation table; compound imperfect (affirmative),76
+አያቆፍሊ,ayaqofli,v,en,,,,action verb conjugation table; present/future negative,76
+የቆፍሊ,yeqofli,v,en,,,,action verb conjugation table; 3rd person pronoun form (male/female),76
+መቆፈል,meqofl,v,en,,,,action verb conjugation table; infinitive (to + verb),76
+ቁፋል,quful,v,en,,,,action verb conjugation table; passive form ('ed' verb),76
+ተቁፍላት,tquflat,v,en,,,,action verb conjugation table; compound imperfect (affirmative); second-row form,76
+ተቁፍሉሜት,yeqoflumel,v,en,,,,action verb conjugation table; present/future negative; second-row form; romanization does not match Ethiopic in source,76
+ተቆፍሊ,teqofli,v,en,,,,action verb conjugation table; 3rd person pronoun form (male/female); second-row form,76
+የከፍታል,yekefal,v,en,,,,action verb conjugation table; compound imperfect (affirmative),76
+አይኪፈት,aykfat,v,en,,,,action verb conjugation table; present/future negative,76
+የከፈት,yekeeft,v,en,,,,action verb conjugation table; 3rd person pronoun form (male/female),76
+መክፈት,mekeft,v,en,,,,action verb conjugation table; infinitive (to + verb),76
+ኩፋት,kufut,v,en,,,,action verb conjugation table; passive form ('ed' verb),76
+ቲከፋታት,takfetat,v,en,,,,action verb conjugation table; compound imperfect (affirmative); second-row form,76
+ቲከፍቱሜት,yekaftumel,v,en,,,,action verb conjugation table; present/future negative; second-row form; romanization does not match Ethiopic in source,76
+ተክፈት,tekft,v,en,,,,action verb conjugation table; 3rd person pronoun form (male/female); second-row form,76
+ይሼምቃል,yeshmqal,v,en,,,,action verb conjugation table; compound imperfect (affirmative),76
+አይሼምቂ,ayashemqi,v,en,,,,action verb conjugation table; present/future negative,76
+መሼመቅ,meshemq,v,en,,,,action verb conjugation table; infinitive (to + verb),76
+ሹሙቅ,shumuq,v,en,,,,action verb conjugation table; passive form ('ed' verb),76
+ቲሼምቃት,tishemqat,v,en,,,,action verb conjugation table; compound imperfect (affirmative); second-row form,76
+ተሺምቁሜት,yishemqal,v,en,,,,action verb conjugation table; present/future negative; second-row form; romanization does not match Ethiopic in source,76
+ተሼማቂ,tshemqi,v,en,,,,action verb conjugation table; 3rd person pronoun form (male/female); second-row form,76
+ይሲትራል,yesitral,v,en,,,,action verb conjugation table; compound imperfect (affirmative),76
+አይሴትሪ,aysetri,v,en,,,,action verb conjugation table; present/future negative,76
+ያሲትሪ,yesteri,v,en,,,,action verb conjugation table; 3rd person pronoun form (male/female),76
+መሴተር,meseter,v,en,,,,action verb conjugation table; infinitive (to + verb),76
+ሱቱር,sutur,v,en,,,,action verb conjugation table; passive form ('ed' verb),76
+ቲሲትራት,tisitrat,v,en,,,,action verb conjugation table; compound imperfect (affirmative); second-row form,76
+አትሴትሪ,itisltrat,v,en,,,,action verb conjugation table; present/future negative; second-row form; romanization does not match Ethiopic in source,76
+ተሴቲሪ,tesetri,v,en,,,,action verb conjugation table; 3rd person pronoun form (male/female); second-row form,76
+ያኚ ኢሾውት,,n,en,action verbs (grammar),,,grammatical term; also ሐፍቲ ኢሾውት,76
+ሐሉፍዛ ወቅቲ,,n,en,past tense (grammar),,,grammatical term,79
+ወቅቲ,,n,en,tense (grammar),,,grammatical term,79
+ወልዳች,weldach,n,en,children,ወልዳች ሌጡ።,,,79
+ጂናም,jinam,n,en,mad (person),ጂናም ሙራየት ሰበራ,The mad broke mirror.,,79
+ሙራየት,murayat,n,en,mirror,ጂናም ሙራየት ሰበራ,The mad broke mirror.,,79
+ሰበራ,sabara,v,en,broke,ጂናም ሙራየት ሰበራ,The mad broke mirror.,past (perfect),79
+ቡርቱኻን,burtkhan,n,en,orange,አባዮ ቡርቱኻን ቁጫጭቲ,The woman slashed orange.,,79
+ቁጫጭቲ,quchachte,v,en,(she) slashed,አባዮ ቡርቱኻን ቁጫጭቲ,The woman slashed orange.,past (perfect),79
+አባዮ,abdayo,n,en,woman,አባዮ ቡርቱኻን ቁጫጭቲ,The woman slashed orange.,romanized abayo on p.67,79
+ኤቀዳች,eqadach,n,en,leaders,ኢቀዳች ታጪና ሚሼት ዱሙም መሰመትቤ ናሩ,Leaders were in meeting the whole evening yesterday.,also spelled ኢቀዳች,80
+ቃሐት,qahat,n,en,girl,አን ዚወጠኹ ሰአ ቃሐት ቲትጌበልቤ ናርቲ,The girl was sitting when I left.,spelled ቀሐት/quhat on p.82,80
+ሐከሚ,hakim,n,en,doctor,አባ ሐከሚኢንታ,The man is doctor.,,81
+ጋር,gar,n,en,house,ጊድር ጋር ሃለዩ,They have big house.,,81
+ጊድር,,adj,en,big,ጊድር ጋር ሃለዩ,They have big house.,spelled ጊዲር on p.67,81
+ከሊም,kalim,n,en,carpet,ነደባቤ ከሊም ኑጡፍቤ ሐል,There is carpet spread on nedeba.,,81
+ሃለዩ,haleyu,v,en,they have,ጊድር ጋር ሃለዩ,They have big house.,hal sentence (possession),81
+ሶዛ,soza,adv,en,in the morning,ሑዋ ሶዛ ይዲጃል,He will come in the morning.,temporal adverb,82
+አትሐሪ,athari,adv,en,later on,ቀሐት አትሐሪ ቱቡአት,The girl will arrive later on.,temporal adverb indicating future; also atehari,82
+ኪል ኤቀድ,,adv,en,future,አን ኪል ኤቀድ ሙዲር ኡኹናኽ።,I will be a director,temporal adverb indicative of future; heads 'Future' column p.84,82
+ሌንታ,lenta,,en,future marker,ሊጂ ሪሳላ ይከትቢሌንታ,The boy will write a letter.,suffix -lenta (Abdurahman Garad),82
+ዊሊእ ወቅቲ,,n,en,future tense (grammar),,,grammatical term,82
+ኢዴቤ,idebe,adv,en,here,አን ኢዴቤ ኢትጌበላኽ,I will sit here.,,82
+ኢትጌበላኽ,itgeblakh,v,en,I will sit,አን ኢዴቤ ኢትጌበላኽ,I will sit here.,,82
+ይዲጃል,yidjial,v,en,he will come,ሑዋ ሶዛ ይዲጃል,He will come in the morning.,,82
+ቱቡአት,tibuat,v,en,she will arrive,ቀሐት አትሐሪ ቱቡአት,The girl will arrive later on.,,82
+አረቢ,Arabi,n,en,Arabic,ሊጂ አረቢ ይከትባል,The boy will write Arabic.,,82
+ኢሾውት ደበል,,n,en,adverb (grammar),,,grammatical term,83
+ቲወቅቲ ኢሾውት ደበል,,n,en,adverb of time (grammar),,,grammatical term,83
+ቲኹንቲ ኢሾውት,,n,en,manner (adverb of manner),ኪታቡ ኢሼትቤ ኡጫ።,,grammatical term,83
+መትጊራገብ,,n,en,frequency (adverb of frequency),ሞአይ ኪም ሐረዌ ይሊጣል።,,grammatical term,83
+ቲወቅቲ,,n,en,time (adverb of time),መድረሰቤ አኻ ዲጂኹ።,,grammatical term,83
+ቤቀድ,bequd,adv,en,before; past,አን ቤቀድ(አወል) ዊጂንናርኹ,I was kid before.,heads 'Past' column,84
+አወል,,adv,en,before,አኻሽ አወል ዊጂን ናርሺ,You were kid before.,given as alternative to ቤቀድ,84
+አኸ,,adv,en,now; present,አን አኸ ካቲብንተኝ,I am a writer now.,heads 'Present' column; also spelled አኻ,84
+ካቲብ,,n,en,writer,አን አኸ ካቲብንተኝ,I am a writer now.,,84
+ዳክተሪ,,n,en,doctor,አኻኽ አኻ ዳክተሪንተኽ,You are doctor now.,,84
+ሙዲር,,n,en,director,አን ኪል ኤቀድ ሙዲር ኡኹናኽ,I will be a director.,,84
+ማኔጀር,,n,en,manager,አኸኽ ኪል ኤቀድ ማኔጀር ቱኹናኽ,You will be a manager.,,84
+አይ,,n,en,mother,አኸሸ ኪል ኤቀድ አይ ቱኹናሸ,You will be a mother.,,84
+ሐለት,halat,n,en,situation,ዪሐለት ዚናሬው ሳቲ አሰር አመት ቤቀድ ናር,It was 70 years ago that the situation was…,,85
+ዚናሬው,zenarew,v,en,(it) was,ዪሐለት ዚናሬው ሳቲ አሰር አመት ቤቀድ ናር,It was 70 years ago that the situation was…,nara with pseudo-object suffix pronoun 'it',85
+ዚኻኔው,zekhanew,v,en,(it) happened,,,pseudo-object suffix pronoun 'it',85
+ጌይ ሲናን,,n,en,Harari language,ዚክሪ ኪታበ ዚትከተቤው ጌይ ሲናንቤ የኸኒማም,Even though the Zekr book was written in Harari…,,87
+ዚቀራች,ziqarach,n,en,the remaining,ዚቀራች ሚሻ ጋርዚዩ የቀናሉ,The remained move to their place (home).,ዚቀራ + plural suffix -ach,88
+ዚቀራ,ziqara,v,en,remain,,,verb qura (ቀራ),88
+ዚዩም,ziyum,,en,their (possessive suffix),ያንሲዚዩም በሪ ቃጪቤ ይትረኻባሉ,Few are beyond the gate in rural area.,suffix,88
+ይባሕዚ,yebahzi,v,en,,,,from verb ባዛሐ (bazaha); -zo suffix,88
+ያንሲ,yansi,v,en,,,,from verb አናሳ (anasa),88
+ዚሞታችሌ,zemotachle,n,en,for the dead,አዞ ኩትዞም ዚሞታችሌ የቦርዲ ይላል,"He says, may it likewise reach for the dead.",from verb ሞታ (mota),89
+ዚጦራች,zetorach,v,en,,,,from verb ጦራ (tora),89
+ዚታውቃች,zitawoqach,v,en,,,,from verb ታወቃ (tawaqa); example spelling ዚታወቃች,89
+ዜቄቀላች,ziqeqalach,v,en,,,,from verb ቄቀላ (qeqala),89
+ይደልጊዛላች,yidilgizalch,v,en,,,,"compound verb, simple present (imperfect), plural -zalach; root ዲለጋ; paired with ዱካን (dukan)",90
+ዲለጋ,delega,v,en,,,,root verb (no gloss given),90
+ይዲጂዛላች,yidigizalach,v,en,,,,"compound verb, simple present (imperfect), plural -zalach; root ዲጃ; paired with መተዋኸብሌ (metwakhable)",90
+ዲጃ,dija,v,en,,,,root verb (no gloss given),90
+ይቀህሚዛለች,yeqahmizalach,v,en,,,,"compound verb, simple present (imperfect), plural -zalach; root ቀመሐ; paired with በጂሕ (bagih)",90
+ቀመሐ,qamha,v,en,,,,root verb (no gloss given),90
+ይኸሪዛላች,yekharizalach,v,en,,,,"compound verb, simple present (imperfect), plural -zalach; root ኸራ; paired with ቀብሪ (qubri)",90
+ኸራ,khara,v,en,,,,root verb (no gloss given),90
+ይኽሸዛለች,yekhashhizalach,v,en,,,,"compound verb, simple present (imperfect), plural -zalach; root ወኻባ; paired with መትዋኸብሌ (metwakhable)",90
+ወኻባ,wakhaba,v,en,bought,ከማል ኮምፐየተር ወኻባ,Kamal bought computer.,root verb listed p.90,91
+ወልዲ,,n,en,boy,ወልዲ ደርሲዞው ይከትባል,The boy writes notes.,,92
+መክተብ,,v,en,writing (infinitive 'to write'),ወልዲ መክተብቤ ሐል,The boy is writing notes.,with -be + hal: present continuous,92
+ደባ ደባ,deba deba,n,en,riddles,,,Harari riddles,93
+ቢላ ፈቲት ዚዜገዶ,bila fetit ze zegedo,phrase,en,Stretched without string,,,"riddle (relative perfect, past verb of copula)",94
+ደቺቤ ይገድሪዛል,dechi be yegdrizal,phrase,en,Bigger than earth,,,riddle (present affirmative),94
+ኡሱእ ዘየትጋኛ,uss zeydganqa,phrase,en,Unreachable,,,riddle (negative present),94
+ሐይቤ ነጪሕ,hay be nechih,phrase,en,Whiter than milk,,,"riddle (simple imperfect, auxiliary ዚታ omitted)",94
+ዬላል፡ ይሰቻል,yolal yesechal,phrase,en,That eats and drinks,,,riddle (compound imperfect),94
+ቀጠጡቤ የቁፍለሎ,qetetu be yequflu,phrase,en,That closes with splinter,,,riddle (impersonal imperfect),94
+ሚሼት ቡን አጭኹ,mishet bun achkhu,phrase,en,I spread coffee bean at night.,,,riddle (possessive suffix pronoun 1st person),94
+ኡሩሶ ጠይ ፡አራትዞ ቄሕ,uruso tay aratzo qeh,phrase,en,"The head black, the tongue red.",,,riddle (copula ellipsis),95
+ሳሳ ደርማ ኡሰጡቤ አሀድ አሩዚት,sasa darma ustube ahad aruzit,phrase,en,One bride among thirty boys,,,riddle (verb of existence omitted),95
+አፍቤ ዪመሪ መቀጡቤ ይጢሚ,afbe yemeri meqetube yitimi,phrase,en,Delicious in sauce bitter in mouth,,,riddle (contrast),95
+ኢጂቤ ይዘሮ አፍቤ ይለቅሞ,"Ijibe yezero, afbe yeleqmo",phrase,en,Disperse by hand gather by mouth,,,riddle (contrast nouns),95
+መቀጡ ሙሉ ኡንቃ መቀጡ ሙሉ ሸበት,"meqetu mulu unqa, meqetu mulu shebt",phrase,en,Full bowl popcorn full bowl grey hair,,,riddle (parallelism),95
+ዚታ,zeta,v,en,,,,copula/auxiliary often omitted in riddles,94
+ሑዋ,huwa,pron,en,he,,,option/alternative to azo (አዞ),97
+ሒያ,hiya,pron,en,she,,,option/alternative to azze (አዜ),97
+ሩመድ,,n,en,persons,,,grammatical term: persons in pronouns,98
+አሴይኒ,,n,en,1st person,,,grammatical label in pronoun table (speaker speaks about himself),98
+የሲኖ,,n,en,2nd person,,,grammatical label in pronoun table (speaker speaks to someone),98
+ዘሌል,,n,en,3rd person,,,grammatical label in pronoun table (speaker speaks about absent people),98
+ኢናች,enach,pron,en,we,ኢናች ጊሺ ጌይ ኒሊጣና።,We will go to Harar tomorrow.,1st person plural; also romanized inach,98
+አኻኽ,akhakh,pron,en,you (male),አኻኽ ጊሸ ጌይ ቲሊጣኽ።,You will go to Harar tomorrow,2nd person singular masculine,98
+አኻሸ,akhash,pron,en,you (female),አኻሸ ጊሽ ጌይ ቲሊጣሽ።,You will go to Harar tomorrow,2nd person singular feminine; also spelled አኻሽ,98
+አኻኻች,akhakhach,pron,en,you (plural),አኻኻች ጊሸ ጌይ ቲሊጣኹ።,You (plural) will go to Harar tomorrow.,2nd person plural,98
+ሙጢ,mutti,pron,en,"only, alone",,,indefinite pronoun,98
+ሔበል,hebal,pron,en,"only, alone",,,listed with mutti under indefinite pronouns,98
+ሔበላች,hebelach,pron,en,"only, alone",,,listed with mutti under indefinite pronouns; inflected form of ሔበል,98
+ሔበሉ,hebelu,pron,en,"only, alone",,,listed with mutti under indefinite pronouns; inflected form of ሔበል,98
+ሔበላቹ,hebelachu,pron,en,"only, alone",,,listed with mutti under indefinite pronouns; inflected form of ሔበል,98
+አጢቤአጢ,atti be atti,pron,en,"with one another, each other",አጢቤአጢ ተማሐሐጡ,Kicked each other,indefinite pronoun / collocation; also romanized atibe ati,98
+ዱፉን,dufun,pron,en,all,,,indefinite pronoun,98
+ኢሊጣኽ,illitakh,v,en,I will go,አን ጊሸ ጌይ ኢሊጣኽ።,I will go to Harar tomorrow.,prefix ኢ + suffix ኽ mark 1st person singular,99
+ኒሊጣና,nilitana,v,en,we will go,ኢናች ጊሺ ጌይ ኒሊጣና።,We will go to Harar tomorrow.,prefix ኒ + suffix ና mark 1st person plural,99
+ቲሊጣኽ,tilitakh,v,en,you (m.) will go,አኻኽ ጊሸ ጌይ ቲሊጣኽ።,You will go to Harar tomorrow,2nd person singular masculine,99
+ቲሊጣኹ,tilitakhu,v,en,you (pl.) will go,አኻኻች ጊሸ ጌይ ቲሊጣኹ።,You (plural) will go to Harar tomorrow.,2nd person plural,99
+ቲሊጣሽ,tilitash,v,en,you (f.) will go,አኻሸ ጊሽ ጌይ ቲሊጣሽ።,You will go to Harar tomorrow,2nd person singular feminine; suffix ሽ marks feminine,99
+ይሊጣል,yilital,v,en,he goes / he will go,አዞ ጊሸ ጌይ ይሊጣል።,He goes to Harar tomorrow.,3rd person singular masculine,99
+ቲሊጣት,tilitat,v,en,she will go,አዜ ጊሸ ጌይ ቲሊጣት።,She will go to Harar tomorrow.,3rd person singular feminine,99
+ይሊጣሉ,yilitalu,v,en,they will go,አዚያች ጊሸ ጌይ ዩሊጣሉ።,They will go to Harar tomorrow.,3rd person plural; example sentence spells it ዩሊጣሉ,100
+መሐጠ,mehate,v,en,kick,አጢቤአጢ ተማሐሐጡ,Kicked each other,reciprocal form ተማሐጡ,100
+ስደባ,sedede,v,en,insult,አጢቤአጢ ተሰዳድቡ,Insulted each other,reciprocal form ተሳደቡ,100
+ወደዳ,wedede,v,en,love,አጢቤአጢ ተዋዳዱ,Loved each other,reciprocal form ተዋደዱ,100
+ቀበጠ,qebeta,v,en,dispute,አጢበአጢ ተቅባበጡ,Confronted each other,reciprocal form ተቃባጡ,100
+ሐፈቀ,hafeqa,v,en,hug,አጢቤአጢ ተህፋፈቁ,Hugged each other,reciprocal form ተሐፈቁ,100
+አጢቤአጢ ተማሐሐጡ,,phrase,en,kicked each other,,,reciprocal of መሐጠ (kick),100
+አጢቤአጢ ተሰዳድቡ,,phrase,en,insulted each other,,,reciprocal of ስደባ (insult),100
+አጢቤአጢ ተዋዳዱ,,phrase,en,loved each other,,,reciprocal of ወደዳ (love),100
+አጢበአጢ ተቅባበጡ,,phrase,en,confronted each other,,,reciprocal of ቀበጠ (dispute),100
+አጢቤአጢ ተህፋፈቁ,,phrase,en,hugged each other,,,reciprocal of ሐፈቀ (hug),100
+ተናኸሰ,,v,en,bite,,,reciprocal derivation (ተ + ናኸሳ) of ነኸሳ; meaning column may refer to base verb,101
+ተጋደለ,,v,en,fought,,,reciprocal derivation (ተ + ጋደላ) of ገደላ,101
+ተጋፈራ,,v,en,corresponded,,,reciprocal derivation (ተ + ጋፈራ) of ገፈራ,101
+ተጋመለ,,v,en,folded,,,reciprocal derivation (ተ + ጋመለ) of ጋመለ,101
+ተማሐጣ,,v,en,struck,,,reciprocal derivation (ተ + ማሐጣ) of መሐጠ,101
+ዛጥነት ያሪ ሱም ሒጋኝ,,n,en,possessive pronoun,,,grammatical term,102
+ኪታብ,kitab,n,en,book,,,,102
+ኪታቤ,kitabe,n,en,book (1st person sg. possessive),,,suffix ኤ,102
+ኪታብዚና,kitabzina,n,en,book (1st person pl. possessive),,,suffix ዚና,102
+ጋሬ,gare,n,en,house (1st person sg. possessive),,,suffix ኤ,102
+ጋርዚና,garzina,n,en,house (1st person pl. possessive),,,suffix ዚና,102
+ኪታብኻ,kitabkha,n,en,book (2nd person sg. masc. possessive),,,suffix ኻ,102
+ኪታብኸሸ,kitabkhash,n,en,book (2nd person sg. fem. possessive),,,suffix ኸሸ,102
+ኪታብኾ,kitabkho,n,en,book (2nd person pl. possessive),,,suffix ኾ,102
+ጋርኻ,garkha,n,en,house (2nd person sg. masc. possessive),,,suffix ኻ,102
+ጋርኸሸ,garkhsh,n,en,house (2nd person sg. fem. possessive),,,suffix ኸሸ,102
+ጋርኾ,garkho,n,en,house (2nd person pl. possessive),,,suffix ኾ,102
+ጋርዞ,garzo,n,en,house (3rd person sg. masc. possessive),,,suffix ዞ,102
+ጋርዜ,gar ze,n,en,house (3rd person sg. fem. possessive),,,suffix ዜ,102
+ጋርዚዩ,gar ziyo,n,en,house (3rd person pl. possessive),,,suffix ዚዩ,102
+ዳፋን,dufan,n,en,bed,,,spelled ዱፋን in the possessive forms,102
+ዱፋኔ,dufane,n,en,bed (1st person sg. possessive),,,,102
+ዱፋን ዚና,dufanzina,n,en,bed (1st person pl. possessive),,,,102
+ዱፋንዞ,dafnzo,n,en,bed (3rd person sg. masc. possessive),,,,102
+ዱፋንዜ,dofeze,n,en,bed (3rd person sg. fem. possessive),,,,102
+ዱፋንኾ,dufeakho,n,en,bed (2nd person pl. possessive),,,,102
+ዱፋንዚዩ,dofen zio,n,en,bed (3rd person pl. possessive),,,,102
+አንዛጥ,,pron,en,my own,,,indicates belonging,103
+እናችዛጥ,,pron,en,our own,,,indicates belonging,103
+አኸኽ ዛጥ,,pron,en,your own (m),,,indicates belonging,103
+አኻሸ ዛጥ,,pron,en,your own (f),,,indicates belonging,103
+አኻኻች ዛጥ,,pron,en,your own (pl),,,indicates belonging,103
+አዞዛጥ,,pron,en,his own,,,indicates belonging,103
+አዜ ዛጥ,,pron,en,her own,,,indicates belonging,103
+አዚያች ዛጥ,,pron,en,their own,,,indicates belonging,103
+የቀኒ ሱም ሒጋኝ,,n,en,demonstrative pronoun,ያእ ኩቱብ ዲነቴ መልታ።,,grammatical term,103
+የትሒብሪ ሱም ሒጋኝ,,n,en,interrogative pronoun,ማኑ መሰናን ቲኻሸኽ?,,grammatical term,103
+ይግለግሊ ሱም ሒጋኝ,,n,en,relative pronoun,ዚነሰኻው አዴጅለኝ,,grammatical term,103
+ዮያ,,pron,en,this,,,demonstrative; listed as ዮያ/ይ,103
+ያእ,,pron,en,that,ያእደቤ ዛል ኑግዳ ኢዴ ይዲጃል።,That guest comes over here.,demonstrative,103
+ዪያች,,pron,en,these,,,demonstrative; listed with ሒያች,103
+የአች,,pron,en,those,,,demonstrative,103
+ኢታተይ,,adv,en,over here,,,demonstrative of place,103
+ያአታይ,,adv,en,over there,,,demonstrative of place,103
+ዪይ,yi,pron,en,this,ዪይ ሚንንታ?,What is this?,demonstrative near singular,104
+የእ,ya,pron,en,that,የእ ሚኒንታ?,What is that?,demonstrative distant singular,104
+ሒያች,hiyach,pron,en,these,ሒያች ሚናቹን ተዩ?,What are these?,demonstrative near plural,104
+ያአች,yaach,pron,en,those,ያአች ወሐቻች አሩዝ መዋለልቤ ሐሉ.,Those girls are inviting for wedding.,demonstrative distant plural,104
+ኢዴ,ede,adv,en,here,ኢዴቤ ሚን ሐል?,What is here?,demonstrative near,104
+አዞዴ,azode,adv,en,there,,,demonstrative distant,104
+ቁራ,,adj,en,near,,,label in demonstrative table,104
+ሩሐቅ,,adj,en,distant,,,label in demonstrative table,104
+ዞ,zo,,en,the,,,referential word / definite suffix,104
+አዞ ኩት,azzo kut,adv,en,thus,,,referential word,104
+አዞ ኩትሶም,azzo kut som,adv,en,likewise,,,referential word,104
+ዚ,zi,pron,en,"who, that, which",ዚዲጃ አባ,person who came,relative pronoun prefix,106
+ቲነብሪባዛኽ አታይ,tinabrebaezak atay,phrase,en,where you live,,,relative clause example,106
+ዘትሔበርኸኝ ሱራቹ,zetheberkhagn surachu,phrase,en,that you asked,,,relative clause example,106
+ኢቂቂሊባዛኽ ሰበብ,iqiqlibazakh sabab,phrase,en,why I mention,,,relative clause example,106
+ዚዲጃ አባ,zidija aba,phrase,en,person who came,,,relative clause,106
+ዚነሳኻ ኪታብ,zinasakha kitab,phrase,en,book that you grabbed,,,relative clause,106
+ዚመለህኻ ጋር,zimalikha gar,phrase,en,house which you chose,,,relative clause,106
+ኻድ,khad,n,en,ones,ጌላች ኻድባሕ መትራአ ኢኸሻኽ።,I need meeting with my own friends,noun + suffix in possessives,106
+ሲናን የጠብቂ ሱም ሒጋኝ,,n,en,reflexive (emphatic) pronoun,,,grammatical term,107
+አን ኡሩሴ,an uruse,pron,en,I myself,አን ኡሩሴ ቲዳጃኩት ኤመድኹኽ።,I myself told you to come.,reflexive 1st sg.,107
+ኢንናች ኡሩሰዚኛ,enach uruszina,pron,en,we ourselves,ኢናች ኡሩስዚኛ ተካሐልናማ ኤመድኔው።,We ourselves agreed to and told him.,reflexive 1st pl.,107
+አኸኽ ኡሩሰኻ,akhak uruskha,pron,en,you yourself (m),,,reflexive 2nd sg. masc.,107
+አኻሽ ኡርሰኽሽ,akhash uniskhash,pron,en,you yourself (f),አኻሸ ኡሩሰኸሽ ኒምዳሐና ባሺማ ኤመድሻ።,You your self (f) agreed and said we tell him.,reflexive 2nd sg. fem.; example spells ኡሩሰኸሽ,107
+ኡሩሰኻ,uraskho,pron,en,you yourselves,,,reflexive 2nd pl. (with akhakhach); Ethiopic as printed matches the 2nd sg. form,107
+አዞ ኡርሶዞ,azo uruszo,pron,en,he himself,አዞ ኡሩስዞ ኢጂዞቤ ሰጤሽ።,He himself by his own/ (in his hand) gave it to you.,reflexive 3rd sg. masc.,107
+አዜ ኡርሰዜ,azze urasze,pron,en,she herself,,,reflexive 3rd sg. fem.,107
+አዚያች ኡሩስዚዩ,azeyach uruszeyy,pron,en,they themselves,አዚያች ኡሩስዚዩ እጂዚዩቤ አቀበዱና።,They themselves by their own/ handed for us,reflexive 3rd pl.,107
+ቱፈሕ,,n,en,apple,የእ ቱፈሕ ንታ ።,That is an apple,,109
+ከበት,kabat,n,en,cupboard,ኢዴቤ ከበት ሐል።,Here is a cupboard.,,109
+ኢ,,,en,yes,ኢ አኸአ ቦኡ።,"Yes, they have",affirmative response,110
+ኢሑሉ,,,en,yes right,,,affirmative response,110
+ኢ የቂንቤ,,phrase,en,"yes, certainly",,,affirmative response,110
+አለዩኽ,alayukh,,en,why not,,,affirmative response,110
+ሜ,,,en,no,,,negative response,110
+ሜእ ሜእ,,phrase,en,"no, no",,,negative response,110
+ላእ,,,en,never,,,negative response,110
+አልታም,,,en,not,,,negative response,110
+ላእ!ላእ,,phrase,en,"no, and never",,,negative response,110
+ሐሸእ,,,en,not at all (never),,,negative response,110
+አበደን,,,en,never and ever,,,negative response,110
+ሱም ደበል,,n,en,adjective,,,grammatical term,111
+ሲፋ,sifa,n,en,adjective,,,'the adjective is simply sifa',111
+ዚነሰአ,zinesa,,en,who took,መሐዋቹ ዚነሰአ አባ ኢዜሬንታ።,,relative clause functioning as adjective before noun አባ,111
+ዘዲጀኸዩ,,,en,which you brought,ጀምአቤ ዘዲጅኻዩ ኪታባች# ጌይታሪኽ የትሊምዳሉ።,,relative form functioning as adjective; spelled ዘዲጅኻዩ in example,111
+ዊጅዞ,luijzo,adj,en,"children, the",,,adjectivized word,114
+ጊዲርዞ,gider zo,adj,en,big one,,,adjectivized word,114
+ዚገዳራዞ,zigidadarazo,adj,en,the bigger,,,adjectivized word,114
+በጂሕ ኡሱእ,beih usu,phrase,en,many people,,,adjectivized phrase,114
+ይበዚሒዞ,yibazizo,adj,en,"most, of",,,adjectivized word,114
+ያንሲዞ,yanis zo,adj,en,the smaller,,,adjectivized word,114
+ያንሰ ዚዩ,yansiziyo,adj,en,smaller ones,,,adjectivized word,114
+አብዛሕ ኡሰእ,abzah usu,phrase,en,many people,,,adjectivized phrase,114
+ይገድሪዛልዞ,yigadarizal zo,adj,en,bigger one,,,adjectivized word,114
+ዛጥ,zat,,en,"belonging (property, belongingness marker)",አዌ ዛጥ,Father's,suffix showing property/belongingness,115
+አዌ ዛጥ,awe zat,phrase,en,father's (belongs to dad),,,possession with ዛጥ,115
+ዊጃች ዛጥ,wijach zat,phrase,en,children's (belongs to children),,,possession with ዛጥ,115
+አፎቻ ዛጥ,afocha zat,phrase,en,Afocha's (belongs to afocha),,,possession with ዛጥ,115
+ሙጋድ ዛጥ,mugad zat,phrase,en,Mugad's (belongs to mugad),,,possession with ዛጥ,115
+ኢራዝ,iraz,n,en,cloth,ኢንዶች ኢራዝዋ አቦች ዛጥ የሲማሉ።,They sell women's and men's clothes.,,115
+ጊድር ጋር,gidir gar,phrase,en,big house,,,adjective + noun,116
+ቀጪን ኡጋ,qechin uga,phrase,en,narrow alley,,,adjective + noun,116
+ሩሑቅ ዘማን,ruhuq zeman,phrase,en,old days,,,adjective + noun,116
+ጉዶር ቲንፋሽ,gudor tinfash,phrase,en,long breath,,,adjective + noun,116
+ሐለስ ዚወረዳቲ,hals zewerditi,phrase,en,avail to praise,,,adjective + noun,116
+ደዋ ዱካን,dawa dukan,n,en,pharmacy,,,noun + noun (first noun functions as adjective),116
+ቶያ ኡሱእ,toya usu,n,en,neighbor,,,noun + noun,116
+ሞይ ዲዋን,wai diwan,n,en,claim court,,,noun + noun; romanization and Ethiopic differ as printed,116
+ሞይ ጋር,moi gir,n,en,working place,,,noun + noun,116
+ዚዲጁ ኡሱአች,zediju usuach,phrase,en,those who came,,,adjectivization integrated in verb; from dija (ዲጃ),117
+ዚቲሮጃ ኪታብ,zitroja kitab,phrase,en,stolen book,,,adjectivization integrated in verb,117
+ደምዞው ዘኮኡ,demzow zekoa,phrase,en,who shed blood,,,adjectivization integrated in verb,117
+ዩሱችዛል አይና,yesuchzal ayna,phrase,en,aromatic odor,,,adjectivization integrated in verb; ዛል modifies verb ሶቻ,117
+በድዞው ዚትኻተራ,badzo zitkhatara,phrase,en,defended his country,,,adjectivization integrated in verb,117
+ዲጃ,dija,v,en,comes,,,stem verb of ዚዲጃ,117
+ሰሳ ሶመንዞ,sasa somenzo,phrase,en,30 days in fasting,,,noun days quantified,118
+ዊጅ ወልዲው,wij weldiw,phrase,en,infant body,,,child defined infant,118
+ጋር ሐዋዝ,gar hawaz,phrase,en,household,,,family in entirety,118
+ዚትሮጃ ኢራዝ,zit roja eraz,phrase,en,stolen cloth,,,cloth identified stolen,118
+ዪ እአሱአች,yi usach,phrase,en,these people,,,demonstrative in plural,118
+ዚቀሩ ጋራች,ziquru garach,phrase,en,remaining families,,,families identified partially,118
+ደርማ መጋድ,darma mugad,phrase,en,boys mugad,,,mugad distinguished,118
+ዩተሚሳሰልዛል ሲናን,yitmisasalzal sinan,phrase,en,similar language,,,language as identical,118
+ጌይ ወልዲ,gey waldi,phrase,en,Harari son,,,son specified as Harari,118
+ደርማ ሙጋድ,derma mugad,phrase,en,youth mugad,,,mugad not of girls,118
+ጊዝማን,gizman,n,en,wish,,,nominal by itself,119
+ኺሾና,khishona,n,en,desire,,,nominal by itself,119
+መውደድ,mewdad,n,en,adore,,,nominal by itself,119
+መጥለእ,metla,n,en,loath,,,nominal by itself,119
+አሀድነት,,n,en,unity,ሙጋዳች አሀድነት ዋ ደድዚዩሌ ፈቀር ሐለዩ።,,nominalized from አሀድ with ነት,119
+መሰመሳ,,adj,en,equal,,,,119
+መሰመሳነት,,n,en,equality,መሰ መሰነት ጊድራ የትረኽባል።,,nominalized from መሰመሳ with ነት,119
+ዋሊ,,n,en,singer,,,,119
+ዋሊነት,,n,en,the singing,ዘማን ዋሊነት ሲጣ ዋ መልመድ ይኸሻል።,,nominalized from ዋሊ with ነት,119
+ነትሌ,nat+le,conj,en,"due to, because, since",ቶያች ዱግ ዛሾነትሌ መጩነቅዞ ይኪባዛሊንታ።,,nominalizing suffix expressing reason,120
+መትናሰእ,metnasa,n,en,marriage,መትናሳእዞ ይረኽባዛል ዘገንዞ ቤሔሪንታ።,,መትናሰእዞ = the marriage,121
+መግደር,,n,en,celebration,በለቹ ተሰቲቤ መግደርዞ ይኹናዛል ኒካህ ቤሔሪንታ,The celebration occurs after nekhah.,,121
+አብዛሕዚዩም,abzahzium,pron,en,most of them,አብዛሕዚዩም ሰብቲ# ያንሲዚዩም አልሐድ፡ ዱቅ ይላሉ።,,,121
+ያንሲዚዩም,yansizum,pron,en,few of them,አብዛሕዚዩም ሰብቲ# ያንሲዚዩም አልሐድ፡ ዱቅ ይላሉ።,,,121
+ይሰግዲዛላች,,n,en,those who pray,ይሰግዲዛል ኡሱአች በጂሂንተዩ።,,nominalization with -ach,121
+ሰደባ,sababa,v,en,insulted,,,nominalization ሲዳደባ,122
+ከተባ,kataba,v,en,wrote,,,nominalization ኪታተባ,122
+ቼኸለ,chekhala,v,en,built,,,nominalization ቺኻኻለ,122
+መሐጣ,mahata,v,en,cheated,መሐጣ ኡሱእ አለይዞ ዩዉዳሜል፡,Cheaters are unwanted by others.,nominalization ሚሐሐጣ,122
+ነሐጣ,nahata,v,en,shake,,,nominalization ኒሐሐጠ,122
+ሙልሉእሲናን,,n,en,sentence,,,grammatical term,123
+ጩቅቲ,,n,en,word,,,grammatical term,123
+ዱቡል ሙልሉእ ሲናን,,n,en,compound sentence,,,grammatical term (Qoram's definition),123
+ሐረግ,,n,en,main clause; clause,አበሰሌውማ ዲላጋ ቦአቤው,,"grammar term; ""(clauses) ሐረግ"" (p.140), ""ሐረግ (main)"" (p.149)",124
+ናራ,nara,v,en,"was (auxiliary ""to be"", singular; with imperfect for habitual events)",ሙጋዳች ጋርሌ ጋር ዩዋሉማ# ጡንሱስ ዛልባ ጋርቤ ይትፌቀሩ ናራ።,,construction [imperfect + nara],126
+ናሩ,naru,v,en,"were (auxiliary ""to be"", plural; with imperfect for habitual events)",,,"plural of nara; also past ""they were"" (p.138)",126
+ጊር,gir,conj,en,when; if (conditional clause marker),ቆራምቤ ከተብ ኺጊር ኡሰሌ ይቡአል።,If you write it correct you understand well.,,128
+ኢሰ...ቤሔርሌ,iss...behrle,conj,en,"""after"" and ""before"" (clause frame: ኢሰ- + perfect ... ቤሐርሌ)",ከሉዞም የረግዚማ፡ ፈሐኒ ኢሰረኸቦ ቤሐርሌ፡ መልመድፎኝ ይሊጦሖል።,,also spelled ኢሲ... ቤሔርሌ / ቤሐርሌ,130
+ኡዞ,azo,pron,en,he,,,printed ኡዞ with romanization azo; examples use አዞ; alternates with huwa,135
+ሒያች,,pron,en,they; these,ሒያች ወሐቻች ሙጋዳቹመልተዩ ዊጃቺንተዩ,They/These are not girls mugads they are children.,,137
+አኻኽ,,pron,en,you (masc. sg.),አኻኽ ሹፌርንተኽ።,You are a driver.,,136
+አኻሽ,,pron,en,you (fem. sg.),አኻሸ ነርሲንተሽ,You are a nurse.,also printed አኻሸ,136
+አኻኻች,,pron,en,you (pl.),አኻኻች ዊጃቺንተኹ።,You are children.,,136
+ተኝ,,v,en,am (I am),አን ኡሰታዝንተኝ,I am a teacher.,"copula present affirmative, 1st sg.; suffixed as -ንተኝ",136
+አልተኙም,,v,en,am not (I am not),አን ሐኪሙመልተኝ /አልተኙም,I am not a doctor.,"copula present negative, 1st sg.; also -መልተኝ",136
+ተና,,v,en,are (we are),ኢናች ሐረሪንተና።,We are Hararis.,"copula present affirmative, 1st pl.",136
+አልተናም,,v,en,are not (we are not),ኢናች አረቡመልተና,We are not Arabs.,"copula present negative, 1st pl.; also -መልተና",136
+ተኽ,,v,en,"are (you are, masc. sg.)",አኻኽ ሹፌርንተኽ።,You are a driver.,"copula present affirmative, 2nd masc. sg.",136
+አልተኹም,,v,en,are not (you are not; masc. sg. per header),አኻኽ መካኒኩመልተኽ።,You are not a mechanic.,copula present negative as printed in headers ተኽ/አልተኹም and ተኹ/አልተኹም (2nd masc. sg. and 2nd pl.); examples use -መልተኽ / አልተኽ,136
+ተሸ,,v,en,"are (you are, fem. sg.)",አኻሸ ነርሲንተሽ,You are a nurse.,"copula present affirmative, 2nd fem. sg.; also spelled ተሽ",136
+አልተሹም,,v,en,"are not (you are not, fem. sg.)",አኻሽ ዶክተሩመልተሸ ።,You are not a doctor.,"copula present negative, 2nd fem. sg.",136
+ተኹ,,v,en,"are (you are, pl.)",አኻኻች ዊጃቺንተኹ።,You are children.,"copula present affirmative, 2nd pl.",136
+ታ,,v,en,is (he is),አዞ/ ሑዋ/ ዶክተሪንታ።,He is a doctor.,"copula present affirmative, 3rd masc. sg.",137
+አልታ,,v,en,is not (he is not),አዞ ነርሲ መልታ (አልታ),He is not a nurse.,"copula present negative, 3rd masc. sg.; also መልታ",137
+ቴ,,v,en,is (she is),አዜ/ ሒያ/ ነርሲንቴ።,She is a nurse.,"copula present affirmative, 3rd fem. sg.",137
+አልቴ,,v,en,is not (she is not),አዜ ዲሬሰሩመልቴ።,She is not a dresser.,"copula present negative, 3rd fem. sg.; also -መልቴ",137
+ተዩ,,v,en,are (they are),አዚያች/ሒያች/ ኢህታቺንተዩ።,They/These are sisters.,"copula present affirmative, 3rd pl.",137
+አልተዩ,,v,en,are not (they are not),አዚያች/ ሒያች ዊጃቹመልተዩ,They/These are not children.,"copula present negative, 3rd pl.; also -መልተዩ",137
+ናርኹ,,v,en,was (I was); were (you pl. were),አን አርጎበሪቤ ናርኹ,I was in Argoberi.,"verb be past affirmative, 1st sg.; same form for 2nd pl. (አኻኻች ኢዴቤ ናርኹ ""You were here"")",138
+አልናርኹም,,v,en,was not (I was not); were not (you pl.),አን መጋሌቤ አልናርኹም።,I was not in Magala.,"verb be past negative, 1st sg.; same form for 2nd pl.",138
+ናርና,,v,en,were (we were),ኢናች አርጎባ በሪቤ ናርና,We were in Argoberi.,"verb be past affirmative, 1st pl.",138
+አልናርናም,,v,en,were not (we were not),ኢናች መጋሌቤ አልናርናም።,We were not in Megala.,"verb be past negative, 1st pl.",138
+ናርኺ,,v,en,"were (you were, masc. sg.)",አኸኽ አርጎባ በሪቤ ናርኺ።,You were in Asumberi.,"verb be past affirmative, 2nd masc. sg.",138
+አልናርኺም,,v,en,"were not (you were not, masc. sg.)",አኻኽ ሱጉድ አጥበሪቤ አልናርኺም።,You were not in saqutat beri.,"verb be past negative, 2nd masc. sg.; header prints አልናርኸም",138
+ናርሺ,,v,en,"were (you were, fem. sg.)",አኻሽ አስማእዲን በሪቤ ናርሺ።,You were in Asademberi.,"verb be past affirmative, 2nd fem. sg.",138
+አልናርሺም,,v,en,"were not (you were not, fem. sg.)",አኻሽ በድሪ በሪቤ አልናርሺም።,You were not in Asedimberi.,"verb be past negative, 2nd fem. sg.",138
+አልናሩም,,v,en,were not (they were not),አዚያች ኢዴቤ አልናሩም።,They were not here.,"verb be past negative, 3rd pl.; affirmative ናሩ",138
+ኡኹናኽ,,v,en,will be (I will be),ኣን ፕሮፌሰር ኡኹናኽ፡,I will be a professor.,"verb be future affirmative, 1st sg.; header also prints ኡኸነኽ",139
+ኡኹኑሜኽ,,v,en,will not be (I will not be),ኣን ተሊሰ ኡኹኑሜኽ,I will not be careless.,"verb be future negative, 1st sg.",139
+ኑኹናና,,v,en,will be (we will be),ኢናች ኢስታዛች ኑኹናና፡,We will be teachers.,"verb be future affirmative, 1st pl.",139
+ኑኹኑሜና,,v,en,will not be (we will not be),ኢናች ሐራሺ ኑኹኑሜና።,We won't be farmers.,"verb be future negative, 1st pl.",139
+ቱኹናኽ,,v,en,"will be (you will be, masc. sg.)",አኸኽ ነጃር ቱኹናኽ,You will be a carpenter.,"verb be future affirmative, 2nd masc. sg.",139
+ቱኹኑሜኽ,,v,en,"will not be (you will not be, masc. sg.)",አኻኽ በናን ቱኹኑሜኽ።,You won't be a mason.,"verb be future negative, 2nd masc. sg.; header prints ተኹኑሜኽ",139
+ቱኹናሽ,,v,en,"will be (you will be, fem. sg.)",አኻሽ ከታቢ ቱኹናሽ,You will be a secretary.,"verb be future affirmative, 2nd fem. sg.",139
+ቱኹኑሜሽ,,v,en,"will not be (you will not be, fem. sg.)",አኻሸ ኡስታዝ ቱኹኑሜሽ።,You won't be a teacher.,"verb be future negative, 2nd fem. sg.",139
+ቱኹናኹ,,v,en,"will be (you will be, pl.)",አኻኻች ኢኮኖሚሰቲ ቱኹናኹ።,You will be an economist.,"verb be future affirmative, 2nd pl.",139
+ቱኹኑሜኹ,,v,en,"will not be (you will not be, pl.)",አኻኻች ኡስታዝ ቱኹኑሜኹ።,You will not be teachers.,"verb be future negative, 2nd pl.",139
+ቱኹናት,,v,en,will be (she will be),/አዚ/ ሐኪም ቱኹናት።,She will be a doctor.,"verb be future affirmative, 3rd fem. sg.",139
+ቱኹኑሜት,,v,en,will not be (she will not be),/አዜ/ ነርሲ ቱኹኑሜት።,She will not be a nurse.,"verb be future negative, 3rd fem. sg.",139
+ይኹናል,,v,en,will be (he will be),ሑዋ በናን ይኹኑሜል ዋሊ ይኹናል።,He won't be a mason he will be a singer.,"verb be future affirmative, 3rd masc. sg.",139
+ይኹኑሜል,,v,en,will not be (he will not be),ሑዋ/አዞ በናን ይኹኑሜል።,He will not be a mason.,"verb be future negative, 3rd masc. sg.",139
+ይኹናሉ,,v,en,will be (they will be),አዚያች ነርስ ይኹናሉ።,They will be nurses.,"verb be future affirmative, 3rd pl.",139
+ይኹኑሜሉ,,v,en,will not be (they will not be),አዚያች ዲሬሰር ይኹኑሜሉ።,They won't be dressers.,"verb be future negative, 3rd pl.",139
+ናሩ,naru,v,en,were (they were),አዚያች አይዴቤ ናሩ።,They were there.,"verb be past affirmative, 3rd pl.",138
+መኽና,,v,en,"be (verb ""to be"")",,,heading መኽና/አልመኽና (be / not be),136
+ኡሰታዝ,,n,en,teacher,አን ኡሰታዝንተኝ,I am a teacher.,"meaning from aligned verb ""be"" example",136
+ሐኪም,,n,en,doctor,አን ሐኪሙመልተኝ,I am not a doctor.,"meaning from aligned verb ""be"" example",136
+ሐረሪ,,n,en,Harari,ኢናች ሐረሪንተና።,We are Hararis.,"meaning from aligned verb ""be"" example",136
+አረብ,,n,en,Arab,ኢናች አረቡመልተና,We are not Arabs.,"meaning from aligned verb ""be"" example",136
+ሹፌር,,n,en,driver,አኻኽ ሹፌርንተኽ።,You are a driver.,"meaning from aligned verb ""be"" example",136
+መካኒክ,,n,en,mechanic,አኻኽ መካኒኩመልተኽ።,You are not a mechanic.,"meaning from aligned verb ""be"" example",136
+ዊጃች,,n,en,children,አኻኻች ዊጃቺንተኹ።,You are children.,"meaning from aligned verb ""be"" example",136
+ሙጋዳች,,n,en,mugads (young men),አኻኻች ሙጋዳቹመልተኹ.,You are not mugads.,"meaning from aligned verb ""be"" example",136
+ነርሲ,,n,en,nurse,አኻሸ ነርሲንተሽ,You are a nurse.,"meaning from aligned verb ""be"" example",136
+ዶክተር,,n,en,doctor,አኻሽ ዶክተሩመልተሸ ።,You are not a doctor.,"meaning from aligned verb ""be"" example",136
+ኢህታች,,n,en,sisters,አዚያች/ሒያች/ ኢህታቺንተዩ።,They/These are sisters.,"meaning from aligned verb ""be"" example",137
+ዲሬሰር,,n,en,dresser,አዜ ዲሬሰሩመልቴ።,She is not a dresser.,"meaning from aligned verb ""be"" example",137
+ወሐቻች,,n,en,girls,ሒያች ወሐቻች ሙጋዳቹመልተዩ ዊጃቺንተዩ,They/These are not girls mugads they are children.,"meaning from aligned verb ""be"" example",137
+ፕሮፌሰር,,n,en,professor,ኣን ፕሮፌሰር ኡኹናኽ፡,I will be a professor.,"meaning from aligned verb ""be"" example",139
+ተሊስ,,adj,en,careless; lazy,አን ተሊስ ኡኹኑሜኽ ! ዚቅ ደላጊ ኡኹናኽ።,I won't be lazy I will be busy.,"meaning from aligned verb ""be"" example",139
+ዚቅ ደላጊ,,adj,en,busy (hard worker),አን ተሊስ ኡኹኑሜኽ ! ዚቅ ደላጊ ኡኹናኽ።,I won't be lazy I will be busy.,"meaning from aligned verb ""be"" example",139
+ኢስታዛች,,n,en,teachers,ኢናች ኢስታዛች ኑኹናና፡,We will be teachers.,"meaning from aligned verb ""be"" example",139
+ሐራሺ,,n,en,farmers,ኢናች ሐራሺ ኑኹኑሜና።,We won't be farmers.,"meaning from aligned verb ""be"" example",139
+ነጃር,,n,en,carpenter,አኸኽ ነጃር ቱኹናኽ,You will be a carpenter.,"meaning from aligned verb ""be"" example",139
+በናን,,n,en,mason,አኻኽ በናን ቱኹኑሜኽ።,You won't be a mason.,"meaning from aligned verb ""be"" example",139
+ከታቢ,,n,en,secretary,አኻሽ ከታቢ ቱኹናሽ,You will be a secretary.,"meaning from aligned verb ""be"" example",139
+ኢኮኖሚስት,,n,en,economist,አኻኻች ኢኮኖሚሰቲ ቱኹናኹ።,You will be an economist.,"meaning from aligned verb ""be"" example",139
+አዞዴቤ,,adv,en,there,አዚያች ኢዴቤ አልናሩም አዞዴቤ ናሩ።,They were not here they were there.,"meaning from aligned verb ""be"" example",138
+ዱቡል ሙልሉእሲናን,,n,en,compound sentence,,,grammar term,140
+ሱሙት,,n,en,group,,,"""Paragraph is group (ሱሙት) of sentences""",140
+ራአይ ታሕሲብ,,n,en,one idea,,,"""on one idea (ራአይ ታሕሲብ)""",140
+ኤቀድ ሙልሉእሲናን,,n,en,topic sentence,,,paragraph writing term,140
+ጊርጋራ ያሺ,,adj,en,supporting (sentence),ጊርጋራ ያሺ ሙልሉእሲናናች,,paragraph writing term,140
+መሔለድ,,n,en,conclusion; to conclude,መትሔለድ ሙልሉእሲናን,,paragraph writing term; also መትሔለድ; listed as a transition word (p.141),140
+ሜገል,,adv,en,first (transition word),,,listed among transition words to build coherence; also ሜገልታኝ,141
+መድበል,,adv,en,further (transition word),መድበልሌ,,also መደበል,146
+አላይ መደበልሌ,,adv,en,further more (transition word),,,also አላይመድበል,146
+አሐድታኝ,,adv,en,firstly (transition/connector),,,"listed with ኮኡታኝ, ሺኢሽታኝ, መቦረዶሌም as sentence connectors",142
+ኮኡታኝ,,adv,en,secondly (transition/connector),,,,142
+ሺኢሽታኝ,,adv,en,thirdly (transition/connector),,,also ሸኢሸታኝቤ (p.146),142
+አሐድ,,num,en,first,,,transition word list,146
+ኮኡት,,num,en,second,,,transition word list,146
+ሺኢሽቲ,,num,en,third,,,"transition word list; book prints English ""Thus"" beside it, apparently for ""Third""",146
+ሜገልቤ,,adv,en,firstly,,,transition word,146
+ከአ ኝቤ,,adv,en,secondly,,,transition word; printed with a gap in the PDF itself (likely ከአታኝቤ),146
+ሸኢሸታኝቤ,,adv,en,thirdly,,,transition word,146
+አሐታኝሺኢ,,phrase,en,the first fact,,,transition phrase,146
+ኮኡታኝሺኢ,,phrase,en,the second fact,,,transition phrase,146
+ሺአሸታኝሺኢ,,phrase,en,the last fact,,,transition phrase,146
+የኽኒማም,,conj,en,but; yet; however (contrast),,,contrast connector; listed with ኢሶ ዞም,147
+ኢሶ ዞም,,conj,en,but; yet; however; nevertheless (contrast),,,contrast connector,147
+መትሚዛዛን,,n,en,contrast,,,category label for connectors,147
+አላይኩትቤ,,conj,en,otherwise,,,choice/disjunction connector,147
+ኢሙኽ,,conj,en,or else,,,choice/disjunction connector,147
+አልታን,,conj,en,or; the other choice/option,ወልዳች ይለምዱኩት ነሲብ መሰጣ# አልታን ነትሊምዳዛና ደረሲ አታይ አልመቦረድዞው ሞቃ ሐልባና።,Allow participation of students or realize weakness in its pedagogy.,"printed ""አል ን"" in the list (glyph gap); also in ""either (ያ)...or (አልታን)"" (p.148)",147
+ኢማኑም,,conj,en,the other choice; the other option,,,listed with አልታን / ኢማን,147
+ይኽኒማም,,conj,en,although,ጌይ ኡሱ ሒልቂቤ ኡኑሰ ይኸኒማም ታሪኽዞ ጊደር ዚታ ኡመትቲንታማ ታሪኽዞቤ ዊ ሊእ ይታወቅበሓል።,"Although Harari is minority number wise, it has significant history in Ethiopia.",compromise connector,147
+ኢሰ ዞም,,conj,en,though; even though,ጌይ ኡሱአእ መልመድዋ ቲጃራቤ ዚቅ ኢሰታዞም ፡ ዬቅዛል ቄሲቤ ጌዩ አላሌቄም።,"Though Hararis play significant role in education and business, Harar has not benefited as such.",compromise connector,147
+አዘኩት,,conj,en,so; thus,,,conclusion connector; example uses አዞኩትዞ,148
+ይቤም,,conj,en,therefore; consequently,,,conclusion connector,148
+ይሌ ባይቲ,,conj,en,subsequently; hence,ሳሚ ፈጣን ሊጂንታ# ይሌ ባይቲም መክታተባችቤ አማጃ።,,conclusion connector; example from p.126,148
+ያ...አልታን,,conj,en,either ... or,,,coordination connector,148
+ኮአት ዞቤም,,phrase,en,either way,,,coordination connector,148
+ሙጥጢ መልታ,,phrase,en,not only,,,"paired with የ...ም..ን ""but also""",148
+የ...ም..ን,,conj,en,but also,,,"coordination; pairs with ሙጥጢ መልታ ""not only""",148
+ወላ...ወላ,,conj,en,neither ... nor,,,coordination connector,148
+ኮኡትዞም,,pron,en,both,,,"""Both ኮኡትዞም ... and (ዋ)""",148
+ዋ,,conj,en,and,ጌይ ሑጡራችዋ በሪያች,,coordination; usually suffixed,148
+ቀዋኢድ,,n,en,grammar,,,,149
+ጠባች,,n,en,sounds,,,,149
+መሰነን,,n,en,spoken (speech),,,"""Spoken (መሰነን)""",149
+መሼሐን,,v,en,organize,,,,149
+መቦአ,,n,en,introductory (paragraph),,,paragraph label,149

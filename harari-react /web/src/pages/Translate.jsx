@@ -1,0 +1,249 @@
+import { useState } from "react";
+import { LANGS, sendFeedback, translate } from "../api.js";
+
+const MAX = 2000;
+
+export default function Translate() {
+  const [src, setSrc] = useState("en");
+  const [tgt, setTgt] = useState("har");
+  const [text, setText] = useState("");
+  const [result, setResult] = useState(null);
+  const [loading, setLoading] = useState(false);
+  const [error, setError] = useState("");
+
+  // One side must be Harari, and the two sides must differ.
+  function pickLang(side, value) {
+    let s = side === "src" ? value : src;
+    let t = side === "tgt" ? value : tgt;
+    if (s === t) {
+      if (side === "src") t = value === "har" ? "en" : "har";
+      else s = value === "har" ? "en" : "har";
+    }
+    if (s !== "har" && t !== "har") {
+      if (side === "src") t = "har";
+      else s = "har";
+    }
+    setSrc(s);
+    setTgt(t);
+  }
+
+  function swap() {
+    setSrc(tgt);
+    setTgt(src);
+    if (result) setText(result.translation);
+    setResult(null);
+  }
+
+  async function submit(e) {
+    e?.preventDefault();
+    const input = text.trim();
+    if (!input || loading) return;
+    setLoading(true);
+    setError("");
+    try {
+      const r = await translate({ text: input, source_lang: src, target_lang: tgt });
+      setResult({ ...r, lang: tgt });
+    } catch (ex) {
+      setError(ex.message);
+    } finally {
+      setLoading(false);
+    }
+  }
+
+  return (
+    <section>
+      <div className="hero">
+        <h1>Translate Harari</h1>
+        <p>
+          Between Gey Sinan, English and Amharic. Every answer shows the dictionary words and example
+          sentences it was based on.
+        </p>
+      </div>
+
+      <form className="card" onSubmit={submit}>
+        <div className="lang-bar">
+          <LangSelect label="From" value={src} onChange={(v) => pickLang("src", v)} />
+          <button type="button" className="icon-btn" onClick={swap} aria-label="Swap languages" title="Swap languages">
+            ⇄
+          </button>
+          <LangSelect label="To" value={tgt} onChange={(v) => pickLang("tgt", v)} />
+        </div>
+
+        <div className="io">
+          <div className="io-pane">
+            <textarea
+              value={text}
+              onChange={(e) => setText(e.target.value)}
+              onKeyDown={(e) => {
+                if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) submit();
+              }}
+              maxLength={MAX}
+              rows={6}
+              lang={src}
+              placeholder="Type or paste text…"
+              required
+            />
+            <div className="io-foot">
+              <span className="hint">Ctrl/⌘ + Enter to translate</span>
+              <span className="hint">{text.length} / {MAX}</span>
+            </div>
+          </div>
+
+          <div className={`io-pane io-out${loading ? " loading" : ""}`} aria-live="polite">
+            {result ? <Result result={result} /> : <p className="placeholder">Translation will appear here.</p>}
+          </div>
+        </div>
+
+        <div className="actions">
+          {error && <p className="error" role="alert">{error}</p>}
+          <button type="submit" className="btn primary" disabled={loading}>
+            {loading ? "Translating…" : "Translate"}
+          </button>
+        </div>
+      </form>
+
+      {result && <Evidence result={result} />}
+      {/* key resets the feedback form for each new translation */}
+      {result && <Feedback key={result.log_id} logId={result.log_id} />}
+    </section>
+  );
+}
+
+function LangSelect({ label, value, onChange }) {
+  return (
+    <select aria-label={label} value={value} onChange={(e) => onChange(e.target.value)}>
+      {LANGS.map((l) => (
+        <option key={l.code} value={l.code}>{l.name}</option>
+      ))}
+    </select>
+  );
+}
+
+function Result({ result }) {
+  const [copied, setCopied] = useState(false);
+
+  async function copy() {
+    try {
+      await navigator.clipboard.writeText(result.translation);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 1500);
+    } catch {
+      /* clipboard blocked */
+    }
+  }
+
+  return (
+    <div>
+      <p className="out-text" lang={result.lang}>{result.translation}</p>
+      <div className="out-meta">
+        <span className={`pill ${result.confidence}`}>{result.confidence} confidence</span>
+        <span className="hint">
+          {result.engine === "memory" ? "Exact match from verified data" : "AI translation"}
+        </span>
+        <button type="button" className="link-btn" onClick={copy}>{copied ? "Copied" : "Copy"}</button>
+      </div>
+      {result.notes && <p className="notes">{result.notes}</p>}
+    </div>
+  );
+}
+
+function Evidence({ result }) {
+  return (
+    <div className="card">
+      <details open>
+        <summary>What this translation was based on</summary>
+        <div className="evidence-grid">
+          <div>
+            <h3>Example sentences</h3>
+            <ul className="ev-list">
+              {result.examples.length === 0 && <li className="ev-empty">No similar sentences in the dataset yet.</li>}
+              {result.examples.map((p) => (
+                <li key={p.id}>
+                  <span className="eth" lang="har">{p.har_text}</span>
+                  <span className="tr">{p.other_text}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div>
+            <h3>Dictionary words</h3>
+            <ul className="ev-list">
+              {result.lexicon.length === 0 && <li className="ev-empty">No dictionary matches.</li>}
+              {result.lexicon.map((e) => (
+                <li key={e.id}>
+                  <span className="eth" lang="har">
+                    {e.headword}
+                    {e.headword_latin && ` · ${e.headword_latin}`}
+                  </span>
+                  <span className="tr">{e.glosses.map((g) => g.text).join("; ")}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      </details>
+    </div>
+  );
+}
+
+function Feedback({ logId }) {
+  const [rating, setRating] = useState(0);
+  const [correction, setCorrection] = useState("");
+  const [msg, setMsg] = useState({ text: "", ok: true });
+  const [sent, setSent] = useState(false);
+  const [busy, setBusy] = useState(false);
+
+  async function send() {
+    const fix = correction.trim();
+    if (!rating && !fix) {
+      setMsg({ text: "Pick a rating or suggest a correction.", ok: false });
+      return;
+    }
+    setBusy(true);
+    try {
+      await sendFeedback(logId, { rating: rating || null, correction: fix || null });
+      setSent(true);
+      setMsg({
+        text: fix ? "Thank you! Your correction was sent for review." : "Thank you for the feedback!",
+        ok: true,
+      });
+    } catch (ex) {
+      setMsg({ text: ex.message, ok: false });
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  return (
+    <div className="card">
+      <h2>How was this translation?</h2>
+      <div className="stars" role="radiogroup" aria-label="Rating">
+        {[1, 2, 3, 4, 5].map((n) => (
+          <button
+            key={n}
+            type="button"
+            className={n <= rating ? "on" : ""}
+            onClick={() => setRating(n)}
+            aria-label={`${n} star${n > 1 ? "s" : ""}`}
+            aria-checked={n === rating}
+            role="radio"
+          >
+            ★
+          </button>
+        ))}
+      </div>
+      <label className="field">
+        <span>
+          Know a better translation? <em>(optional; a reviewer checks it before it's used)</em>
+        </span>
+        <textarea rows={2} maxLength={MAX} value={correction} onChange={(e) => setCorrection(e.target.value)} />
+      </label>
+      <div className="actions">
+        <p className={`hint ${msg.ok ? "success" : "error"}`} aria-live="polite">{msg.text}</p>
+        <button type="button" className="btn" onClick={send} disabled={busy || sent}>
+          Send feedback
+        </button>
+      </div>
+    </div>
+  );
+}

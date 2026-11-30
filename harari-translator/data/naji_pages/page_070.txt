@@ -1,0 +1,52 @@
+### PAGE 70
+BREAK DOWN OF HARARI GRAMMAR
+ The verb sech (ሲቸ) as verb (ኢሾውት)
+Verb Harari Verb Harari
+Secha 1 esechakh 5 tisechakhu
+ኢስቻኽ ቲሰቻኹ
+ሲቸ I drink You drink (plural)
+2 nisechana 6 yesechal
+ኒሰቻና ይሰቻል
+We drink He drinks
+3 tisechakh 7 tisechat
+ቲሰቻኽ ቲሰቻት
+You drink. She drinks.
+4 tisechash 8 ycsechalu
+ቲሰቻሸ ይሰቻሉ
+You drink They drink
+The Harari basic stem hal (ሐል) Harari Basic verb (ሲቸ) drink with al (አል), at (አት) akh (አኽ),
+ash (አሸ) akh (አኽ) alu (አሉ) and ana (አና). The suffixes vary according to number (singular and
+plural) gender (masculine and feminine) and present verb (imperfect).
+The verb asenena (አሴነና) in present and past offered below in table is to show the
+variation of suffix in number and gender.
+Verb Harari Meaning Intended
+Asenena አሴነና
+1 asenakh አሲናኽ I speak/ አን ጌይ ሲናን አሲናኽ።
+2 nesinana ነሲናና we speak/ እናች ጌይ ሲናን ነሲናና።
+3 tasenakh ተሲናኽ you speak (male)/ አኸኽ ጌይ ሲናን ተሲናኸ።
+4 tasinash ተሲናሽ you speak (female)/ አኻሸ ጌይ ሲናን ተሲናሽ።
+5 tasinakhu ተሲናኹ you speak (plural)/አኸኻች ጌይ ሲናን ተሲናኹ።
+6 yasinal የሲናል he speaks/ ሑዋ ጌይ ሲናን የሲናል።
+7 tasinat ተሲናት she speaks/ ሒያ ጌይ ሲናን ተሲናት።
+8 yesinalu የሲናሉ they speak/ አዚያች ጌይ ሲናን የሲናለ።
+INTERMEDIATE LEVEL HARARI GRAMMAR 62
+
+--- TABLE 1
+Secha ሲቸ |  |  | Verb |  |  | Harari |  |  |  |  |  | Verb |  |  | Harari
+ | 1 | esechakh I drink |  |  | ኢስቻኽ |  |  | 5 |  |  | tisechakhu You drink (plural) |  |  | ቲሰቻኹ | 
+ | 2 | nisechana We drink |  |  | ኒሰቻና |  |  | 6 |  |  | yesechal He drinks |  |  | ይሰቻል | 
+ | 3 | tisechakh You drink. |  |  | ቲሰቻኽ |  |  | 7 |  |  | tisechat She drinks. |  |  | ቲሰቻት | 
+ | 4 | tisechash You drink |  |  | ቲሰቻሸ |  |  | 8 |  |  | ycsechalu They drink |  |  | ይሰቻሉ | 
+ |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+
+--- TABLE 2
+ |  |  |  | Verb |  |  | Harari |  |  | Meaning Intended | 
+Asenena |  |  | አሴነና |  |  |  |  |  |  |  | 
+1 |  |  | asenakh |  |  | አሲናኽ |  |  | I speak/ አን ጌይ ሲናን አሲናኽ። |  | 
+2 |  |  | nesinana |  |  | ነሲናና |  |  | we speak/ እናች ጌይ ሲናን ነሲናና። |  | 
+3 |  |  | tasenakh |  |  | ተሲናኽ |  |  | you speak (male)/ አኸኽ ጌይ ሲናን ተሲናኸ። |  | 
+4 |  |  | tasinash |  |  | ተሲናሽ |  |  | you speak (female)/ አኻሸ ጌይ ሲናን ተሲናሽ። |  | 
+5 |  |  | tasinakhu |  |  | ተሲናኹ |  |  | you speak (plural)/አኸኻች ጌይ ሲናን ተሲናኹ። |  | 
+6 |  |  | yasinal |  |  | የሲናል |  |  | he speaks/ ሑዋ ጌይ ሲናን የሲናል። |  | 
+7 |  |  | tasinat |  |  | ተሲናት |  |  | she speaks/ ሒያ ጌይ ሲናን ተሲናት። |  | 
+8 |  |  | yesinalu |  |  | የሲናሉ |  |  | they speak/ አዚያች ጌይ ሲናን የሲናለ። |  | 
