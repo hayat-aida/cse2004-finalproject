@@ -1,37 +1,58 @@
-import { Link, Navigate, NavLink, Route, Routes } from "react-router-dom";
+import { useEffect, useState } from "react";
 import Translate from "./pages/Translate.jsx";
-import Dictionary from "./pages/Dictionary.jsx";
 import Contribute from "./pages/Contribute.jsx";
 import Review from "./pages/Review.jsx";
 
+// Simple page switching with the URL hash (#translate, #contribute, #review),
+// so no router library is needed.
+const PAGES = {
+  translate: { label: "Translate", Component: Translate },
+  contribute: { label: "Add sentences", Component: Contribute },
+  review: { label: "Review", Component: Review },
+};
+
+function currentPage() {
+  const name = window.location.hash.slice(1);
+  return name in PAGES ? name : "translate";
+}
+
 export default function App() {
+  const [page, setPage] = useState(currentPage);
+
+  useEffect(() => {
+    const onHash = () => {
+      setPage(currentPage());
+      window.scrollTo(0, 0);
+    };
+    window.addEventListener("hashchange", onHash);
+    return () => window.removeEventListener("hashchange", onHash);
+  }, []);
+
+  const { Component } = PAGES[page];
+
   return (
     <>
       <header className="topbar">
         <div className="wrap topbar-inner">
-          <Link className="brand" to="/">
+          <a className="brand" href="#translate">
             <span className="brand-mark" aria-hidden="true">ጌ</span>
             <span className="brand-text">
               Gey Sinan <small>Harari translator</small>
             </span>
-          </Link>
+          </a>
           <nav className="nav" aria-label="Main">
-            <NavLink to="/" end>Translate</NavLink>
-            <NavLink to="/dictionary">Dictionary</NavLink>
-            <NavLink to="/contribute">Contribute</NavLink>
-            <NavLink to="/review">Review</NavLink>
+            {Object.entries(PAGES).map(([key, { label }]) => (
+              <a key={key} href={`#${key}`} className={key === page ? "active" : ""}
+                aria-current={key === page ? "page" : undefined}>
+                {label}
+              </a>
+            ))}
           </nav>
         </div>
       </header>
 
       <main className="wrap">
-        <Routes>
-          <Route path="/" element={<Translate />} />
-          <Route path="/dictionary" element={<Dictionary />} />
-          <Route path="/contribute" element={<Contribute />} />
-          <Route path="/review" element={<Review />} />
-          <Route path="*" element={<Navigate to="/" replace />} />
-        </Routes>
+        <Component />
       </main>
 
       <footer className="wrap footer">

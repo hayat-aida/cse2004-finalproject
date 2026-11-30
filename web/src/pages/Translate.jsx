@@ -3,13 +3,25 @@ import { LANGS, sendFeedback, translate } from "../api.js";
 
 const MAX = 2000;
 
+// Remember the Ge'ez toggle in this browser (off by default).
+const geezPref = {
+  get: () => { try { return localStorage.getItem("showGeez") === "1"; } catch { return false; } },
+  set: (on) => { try { localStorage.setItem("showGeez", on ? "1" : "0"); } catch { /* storage unavailable */ } },
+};
+
 export default function Translate() {
+  const [showGeez, setShowGeez] = useState(geezPref.get);
   const [src, setSrc] = useState("en");
   const [tgt, setTgt] = useState("har");
   const [text, setText] = useState("");
   const [result, setResult] = useState(null);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
+
+  function toggleGeez(on) {
+    setShowGeez(on);
+    geezPref.set(on);
+  }
 
   // One side must be Harari, and the two sides must differ.
   function pickLang(side, value) {
@@ -27,10 +39,13 @@ export default function Translate() {
     setTgt(t);
   }
 
+  // The translation as the user currently sees it (Latin or Ge'ez for Harari).
+  const shownTranslation = result && (result.lang === "har" && !showGeez ? result.translation_latin : result.translation);
+
   function swap() {
     setSrc(tgt);
     setTgt(src);
-    if (result) setText(result.translation);
+    if (result) setText(shownTranslation);
     setResult(null);
   }
 
@@ -50,17 +65,31 @@ export default function Translate() {
     }
   }
 
+  const placeholder =
+    src !== "har"
+      ? "Type or paste text…"
+      : showGeez
+        ? "Type Harari in Ge'ez or in English letters…"
+        : "Type Harari in English letters, e.g. hamal";
+
   return (
     <section>
       <div className="hero">
         <h1>Translate Harari</h1>
         <p>
-          Between Gey Sinan, English and Amharic. Every answer shows the dictionary words and example
-          sentences it was based on.
+          Between Gey Sinan, English and Amharic. Harari is shown in English letters; turn on Ge'ez
+          script to see the original spelling too.
         </p>
       </div>
 
       <form className="card" onSubmit={submit}>
+        <div className="toolbar">
+          <label className="switch">
+            <input type="checkbox" role="switch" checked={showGeez} onChange={(e) => toggleGeez(e.target.checked)} />
+            Show Ge'ez script
+          </label>
+        </div>
+
         <div className="lang-bar">
           <LangSelect label="From" value={src} onChange={(v) => pickLang("src", v)} />
           <button type="button" className="icon-btn" onClick={swap} aria-label="Swap languages" title="Swap languages">
@@ -80,7 +109,7 @@ export default function Translate() {
               maxLength={MAX}
               rows={6}
               lang={src}
-              placeholder="Type or paste text…"
+              placeholder={placeholder}
               required
             />
             <div className="io-foot">
@@ -90,7 +119,11 @@ export default function Translate() {
           </div>
 
           <div className={`io-pane io-out${loading ? " loading" : ""}`} aria-live="polite">
-            {result ? <Result result={result} /> : <p className="placeholder">Translation will appear here.</p>}
+            {result ? (
+              <Result result={result} shown={shownTranslation} showGeez={showGeez} />
+            ) : (
+              <p className="placeholder">Translation will appear here.</p>
+            )}
           </div>
         </div>
 
@@ -102,7 +135,7 @@ export default function Translate() {
         </div>
       </form>
 
-      {result && <Evidence result={result} />}
+      {result && <Evidence result={result} showGeez={showGeez} />}
       {/* key resets the feedback form for each new translation */}
       {result && <Feedback key={result.log_id} logId={result.log_id} />}
     </section>
@@ -119,12 +152,13 @@ function LangSelect({ label, value, onChange }) {
   );
 }
 
-function Result({ result }) {
+function Result({ result, shown, showGeez }) {
   const [copied, setCopied] = useState(false);
+  const isHarari = result.lang === "har";
 
   async function copy() {
     try {
-      await navigator.clipboard.writeText(result.translation);
+      await navigator.clipboard.writeText(shown);
       setCopied(true);
       setTimeout(() => setCopied(false), 1500);
     } catch {
@@ -134,7 +168,10 @@ function Result({ result }) {
 
   return (
     <div>
-      <p className="out-text" lang={result.lang}>{result.translation}</p>
+      <p className="out-text" lang={isHarari && showGeez ? "har" : result.lang}>{shown}</p>
+      {isHarari && showGeez && result.translation_latin && (
+        <span className="out-sub">{result.translation_latin}</span>
+      )}
       <div className="out-meta">
         <span className={`pill ${result.confidence}`}>{result.confidence} confidence</span>
         <span className="hint">
@@ -147,10 +184,21 @@ function Result({ result }) {
   );
 }
 
-function Evidence({ result }) {
+/** A piece of Harari: Latin only, or Ge'ez with the Latin underneath. */
+function Harari({ geez, latin, showGeez }) {
+  if (!showGeez) return <span className="eth">{latin}</span>;
+  return (
+    <>
+      <span className="eth" lang="har">{geez}</span>
+      {latin && latin !== geez && <span className="latin">{latin}</span>}
+    </>
+  );
+}
+
+function Evidence({ result, showGeez }) {
   return (
     <div className="card">
-      <details open>
+      <details>
         <summary>What this translation was based on</summary>
         <div className="evidence-grid">
           <div>
@@ -159,7 +207,7 @@ function Evidence({ result }) {
               {result.examples.length === 0 && <li className="ev-empty">No similar sentences in the dataset yet.</li>}
               {result.examples.map((p) => (
                 <li key={p.id}>
-                  <span className="eth" lang="har">{p.har_text}</span>
+                  <Harari geez={p.har_text} latin={p.har_latin} showGeez={showGeez} />
                   <span className="tr">{p.other_text}</span>
                 </li>
               ))}
@@ -171,10 +219,7 @@ function Evidence({ result }) {
               {result.lexicon.length === 0 && <li className="ev-empty">No dictionary matches.</li>}
               {result.lexicon.map((e) => (
                 <li key={e.id}>
-                  <span className="eth" lang="har">
-                    {e.headword}
-                    {e.headword_latin && ` · ${e.headword_latin}`}
-                  </span>
+                  <Harari geez={e.headword} latin={e.headword_roman} showGeez={showGeez} />
                   <span className="tr">{e.glosses.map((g) => g.text).join("; ")}</span>
                 </li>
               ))}
@@ -222,11 +267,11 @@ function Feedback({ logId }) {
           <button
             key={n}
             type="button"
+            role="radio"
             className={n <= rating ? "on" : ""}
             onClick={() => setRating(n)}
             aria-label={`${n} star${n > 1 ? "s" : ""}`}
             aria-checked={n === rating}
-            role="radio"
           >
             ★
           </button>
@@ -234,7 +279,7 @@ function Feedback({ logId }) {
       </div>
       <label className="field">
         <span>
-          Know a better translation? <em>(optional; a reviewer checks it before it's used)</em>
+          Know a better translation? <em>(optional; Ge'ez or English letters are both fine)</em>
         </span>
         <textarea rows={2} maxLength={MAX} value={correction} onChange={(e) => setCorrection(e.target.value)} />
       </label>

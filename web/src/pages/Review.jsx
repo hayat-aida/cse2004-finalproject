@@ -84,6 +84,7 @@ export default function Review() {
             <li className="entry" key={item.id}>
               <div className="entry-head">
                 <span className="entry-word" lang="har">{item.har_text}</span>
+                {item.har_latin !== item.har_text && <span className="entry-latin">{item.har_latin}</span>}
               </div>
               <p style={{ margin: 0 }}>
                 <span className="lang-tag">{item.other_lang.toUpperCase()}</span>

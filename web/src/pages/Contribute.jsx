@@ -7,10 +7,10 @@ export default function Contribute() {
   return (
     <section>
       <div className="hero">
-        <h1>Contribute</h1>
+        <h1>Teach the translator</h1>
         <p>
-          Help build the first open Harari dataset. Submissions are checked by a reviewer before they're
-          used for translation.
+          Add Harari sentences you know with their meaning. Once a reviewer approves them, the translator
+          uses them right away as examples, so it gets better at whole sentences, not just single words.
         </p>
       </div>
 
@@ -79,8 +79,9 @@ function PairForm() {
   return (
     <form className="card" onSubmit={submit}>
       <label className="field">
-        <span>Harari sentence (Ge'ez script)</span>
-        <textarea rows={3} required maxLength={2000} lang="har" value={form.har_text} onChange={set("har_text")} />
+        <span>Harari sentence <em>(Ge'ez script is best; English letters are OK)</em></span>
+        <textarea rows={3} required maxLength={2000} lang="har" value={form.har_text} onChange={set("har_text")}
+          placeholder="e.g. ሊጂ ኪታብ ይቀራል  or  liji kitab yiqaral" />
       </label>
       <div className="row">
         <label className="field narrow">
@@ -101,8 +102,9 @@ function PairForm() {
         </label>
       </div>
       <label className="field">
-        <span>Translation</span>
-        <textarea rows={3} required maxLength={2000} value={form.other_text} onChange={set("other_text")} />
+        <span>What it means</span>
+        <textarea rows={3} required maxLength={2000} value={form.other_text} onChange={set("other_text")}
+          placeholder="e.g. The boy reads a book." />
       </label>
       <FormActions busy={busy} msg={msg} label="Submit sentence" />
     </form>
@@ -153,11 +155,11 @@ function WordForm() {
     <form className="card" onSubmit={submit}>
       <div className="row">
         <label className="field">
-          <span>Harari word (Ge'ez script)</span>
+          <span>Harari word <em>(Ge'ez or English letters)</em></span>
           <input required lang="har" value={form.headword} onChange={set("headword")} />
         </label>
         <label className="field">
-          <span>Romanized <em>(optional)</em></span>
+          <span>In English letters <em>(optional)</em></span>
           <input placeholder="e.g. hamal" value={form.headword_latin} onChange={set("headword_latin")} />
         </label>
         <label className="field narrow">

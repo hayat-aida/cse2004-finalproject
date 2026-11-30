@@ -32,6 +32,11 @@ def test_build_prompt_includes_evidence_and_text():
     assert "<text>\ninput text\n</text>" in prompt
 
 
+def test_build_prompt_flags_romanized_input():
+    prompt = build_prompt("hamal", "har", "en", [], [], romanized_input=True)
+    assert "Latin letters" in prompt
+
+
 def test_parse_llm_json_variants():
     assert parse_llm_json('{"translation":"x","confidence":"high","notes":""}')["translation"] == "x"
     fenced = '```json\n{"translation":"y","confidence":"medium"}\n```'
