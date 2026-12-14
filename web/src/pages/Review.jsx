@@ -44,7 +44,7 @@ export default function Review() {
   const count = (n) => (n ? ` (${n})` : "");
 
   return (
-    <section>
+    <section className="page">
       <div className="hero">
         <h1>Review queue</h1>
         <p>Approve submissions so they're used for translation. Reviewers only.</p>

@@ -5,7 +5,7 @@ export default function Contribute() {
   const [tab, setTab] = useState("pair");
 
   return (
-    <section>
+    <section className="page">
       <div className="hero">
         <h1>Teach the translator</h1>
         <p>

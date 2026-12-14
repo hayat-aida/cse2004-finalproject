@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { LANGS, sendFeedback, translate } from "../api.js";
+import { SPEECH_LANG, useSpeech } from "../useSpeech.js";
 
 const MAX = 2000;
 
@@ -17,6 +18,16 @@ export default function Translate() {
   const [result, setResult] = useState(null);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
+
+  const speech = useSpeech({
+    lang: SPEECH_LANG[src],
+    onText: (t) => setText(t.slice(0, MAX)),
+    // English/Amharic: translate as soon as you stop talking.
+    // Harari: the recognizer is only approximate, so let the user check the text first.
+    onDone: (t) => {
+      if (src !== "har") run(t);
+    },
+  });
 
   function toggleGeez(on) {
     setShowGeez(on);
@@ -40,23 +51,22 @@ export default function Translate() {
   }
 
   // The translation as the user currently sees it (Latin or Ge'ez for Harari).
-  const shownTranslation = result && (result.lang === "har" && !showGeez ? result.translation_latin : result.translation);
+  const shown = result && (result.lang === "har" && !showGeez ? result.translation_latin : result.translation);
 
   function swap() {
     setSrc(tgt);
     setTgt(src);
-    if (result) setText(shownTranslation);
+    if (result) setText(shown);
     setResult(null);
   }
 
-  async function submit(e) {
-    e?.preventDefault();
-    const input = text.trim();
-    if (!input || loading) return;
+  async function run(input) {
+    const value = (input ?? text).trim();
+    if (!value || loading) return;
     setLoading(true);
     setError("");
     try {
-      const r = await translate({ text: input, source_lang: src, target_lang: tgt });
+      const r = await translate({ text: value, source_lang: src, target_lang: tgt });
       setResult({ ...r, lang: tgt });
     } catch (ex) {
       setError(ex.message);
@@ -67,71 +77,111 @@ export default function Translate() {
 
   const placeholder =
     src !== "har"
-      ? "Type or paste text…"
+      ? "Type, paste or tap the mic…"
       : showGeez
         ? "Type Harari in Ge'ez or in English letters…"
         : "Type Harari in English letters, e.g. hamal";
 
+  let voiceNote = "";
+  if (speech.error) voiceNote = speech.error;
+  else if (speech.listening) voiceNote = src === "har" ? "Listening… (Harari uses the Amharic recognizer, so check the text before translating)" : "Listening… pause when you're done.";
+
   return (
-    <section>
+    <section className="page">
       <div className="hero">
         <h1>Translate Harari</h1>
-        <p>
-          Between Gey Sinan, English and Amharic. Harari is shown in English letters; turn on Ge'ez
-          script to see the original spelling too.
-        </p>
+        <p>Between Gey Sinan, English and Amharic. Type, or speak with the mic.</p>
       </div>
 
-      <form className="card" onSubmit={submit}>
-        <div className="toolbar">
-          <label className="switch">
-            <input type="checkbox" role="switch" checked={showGeez} onChange={(e) => toggleGeez(e.target.checked)} />
-            Show Ge'ez script
-          </label>
-        </div>
-
-        <div className="lang-bar">
+      <form
+        className="card translator"
+        onSubmit={(e) => {
+          e.preventDefault();
+          run();
+        }}
+      >
+        <div className="translator-bar">
           <LangSelect label="From" value={src} onChange={(v) => pickLang("src", v)} />
-          <button type="button" className="icon-btn" onClick={swap} aria-label="Swap languages" title="Swap languages">
-            ⇄
+          <button type="button" className="icon-btn swap" onClick={swap} aria-label="Swap languages" title="Swap languages">
+            <SwapIcon />
           </button>
           <LangSelect label="To" value={tgt} onChange={(v) => pickLang("tgt", v)} />
         </div>
 
-        <div className="io">
-          <div className="io-pane">
+        <div className="panes">
+          <div className="pane">
             <textarea
+              className="pane-input"
               value={text}
               onChange={(e) => setText(e.target.value)}
               onKeyDown={(e) => {
-                if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) submit();
+                if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) run();
               }}
               maxLength={MAX}
-              rows={6}
               lang={src}
               placeholder={placeholder}
-              required
+              aria-label="Text to translate"
             />
-            <div className="io-foot">
-              <span className="hint">Ctrl/⌘ + Enter to translate</span>
+            {voiceNote && <p className={`voice-note${speech.error ? " error" : ""}`} role="status">{voiceNote}</p>}
+            <div className="pane-foot">
+              {speech.supported && (
+                <button
+                  type="button"
+                  className={`icon-btn mic${speech.listening ? " listening" : ""}`}
+                  onClick={speech.listening ? speech.stop : speech.start}
+                  aria-label={speech.listening ? "Stop listening" : "Speak"}
+                  aria-pressed={speech.listening}
+                  title={speech.listening ? "Stop listening" : "Speak"}
+                >
+                  <MicIcon />
+                </button>
+              )}
+              {text && (
+                <button type="button" className="link-btn" onClick={() => { setText(""); setResult(null); }}>
+                  Clear
+                </button>
+              )}
+              <span className="spacer" />
               <span className="hint">{text.length} / {MAX}</span>
             </div>
           </div>
 
-          <div className={`io-pane io-out${loading ? " loading" : ""}`} aria-live="polite">
-            {result ? (
-              <Result result={result} shown={shownTranslation} showGeez={showGeez} />
-            ) : (
-              <p className="placeholder">Translation will appear here.</p>
+          <div className={`pane pane-out${loading ? " loading" : ""}`} aria-live="polite">
+            <div className="pane-body">
+              {result ? (
+                <>
+                  <p className="out-text" lang={result.lang === "har" && showGeez ? "har" : result.lang}>{shown}</p>
+                  {result.lang === "har" && showGeez && result.translation_latin && (
+                    <p className="out-sub">{result.translation_latin}</p>
+                  )}
+                  {result.notes && <p className="notes">{result.notes}</p>}
+                </>
+              ) : (
+                <p className="placeholder">{loading ? "Translating…" : "Translation"}</p>
+              )}
+            </div>
+            {result && (
+              <div className="pane-foot">
+                <span className={`pill ${result.confidence}`}>{result.confidence} confidence</span>
+                <span className="hint">{result.engine === "memory" ? "Verified match" : "AI translation"}</span>
+                <span className="spacer" />
+                <CopyButton text={shown} />
+              </div>
             )}
           </div>
         </div>
 
-        <div className="actions">
-          {error && <p className="error" role="alert">{error}</p>}
-          <button type="submit" className="btn primary" disabled={loading}>
-            {loading ? "Translating…" : "Translate"}
-          </button>
+        <div className="translator-foot">
+          <label className="switch">
+            <input type="checkbox" role="switch" checked={showGeez} onChange={(e) => toggleGeez(e.target.checked)} />
+            Show Ge'ez script
+          </label>
+          <div className="actions">
+            {error && <p className="error" role="alert">{error}</p>}
+            <button type="submit" className="btn primary" disabled={loading || !text.trim()}>
+              {loading ? "Translating…" : "Translate"}
+            </button>
+          </div>
         </div>
       </form>
 
@@ -152,35 +202,19 @@ function LangSelect({ label, value, onChange }) {
   );
 }
 
-function Result({ result, shown, showGeez }) {
+function CopyButton({ text }) {
   const [copied, setCopied] = useState(false);
-  const isHarari = result.lang === "har";
-
   async function copy() {
     try {
-      await navigator.clipboard.writeText(shown);
+      await navigator.clipboard.writeText(text);
       setCopied(true);
       setTimeout(() => setCopied(false), 1500);
     } catch {
       /* clipboard blocked */
     }
   }
-
   return (
-    <div>
-      <p className="out-text" lang={isHarari && showGeez ? "har" : result.lang}>{shown}</p>
-      {isHarari && showGeez && result.translation_latin && (
-        <span className="out-sub">{result.translation_latin}</span>
-      )}
-      <div className="out-meta">
-        <span className={`pill ${result.confidence}`}>{result.confidence} confidence</span>
-        <span className="hint">
-          {result.engine === "memory" ? "Exact match from verified data" : "AI translation"}
-        </span>
-        <button type="button" className="link-btn" onClick={copy}>{copied ? "Copied" : "Copy"}</button>
-      </div>
-      {result.notes && <p className="notes">{result.notes}</p>}
-    </div>
+    <button type="button" className="link-btn" onClick={copy}>{copied ? "Copied" : "Copy"}</button>
   );
 }
 
@@ -248,10 +282,7 @@ function Feedback({ logId }) {
     try {
       await sendFeedback(logId, { rating: rating || null, correction: fix || null });
       setSent(true);
-      setMsg({
-        text: fix ? "Thank you! Your correction was sent for review." : "Thank you for the feedback!",
-        ok: true,
-      });
+      setMsg({ text: fix ? "Thank you! Your correction was sent for review." : "Thanks for the feedback!", ok: true });
     } catch (ex) {
       setMsg({ text: ex.message, ok: false });
     } finally {
@@ -260,7 +291,7 @@ function Feedback({ logId }) {
   }
 
   return (
-    <div className="card">
+    <div className="card feedback">
       <h2>How was this translation?</h2>
       <div className="stars" role="radiogroup" aria-label="Rating">
         {[1, 2, 3, 4, 5].map((n) => (
@@ -278,17 +309,29 @@ function Feedback({ logId }) {
         ))}
       </div>
       <label className="field">
-        <span>
-          Know a better translation? <em>(optional; Ge'ez or English letters are both fine)</em>
-        </span>
+        <span>Know a better translation? <em>(optional; Ge'ez or English letters)</em></span>
         <textarea rows={2} maxLength={MAX} value={correction} onChange={(e) => setCorrection(e.target.value)} />
       </label>
       <div className="actions">
         <p className={`hint ${msg.ok ? "success" : "error"}`} aria-live="polite">{msg.text}</p>
-        <button type="button" className="btn" onClick={send} disabled={busy || sent}>
-          Send feedback
-        </button>
+        <button type="button" className="btn" onClick={send} disabled={busy || sent}>Send feedback</button>
       </div>
     </div>
+  );
+}
+
+function SwapIcon() {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M7 4 3 8l4 4" /><path d="M3 8h14" /><path d="m17 20 4-4-4-4" /><path d="M21 16H7" />
+    </svg>
+  );
+}
+
+function MicIcon() {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <rect x="9" y="3" width="6" height="11" rx="3" /><path d="M5 11a7 7 0 0 0 14 0" /><path d="M12 18v3" />
+    </svg>
   );
 }
