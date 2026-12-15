@@ -1,4 +1,8 @@
-from pydantic_settings import BaseSettings, SettingsConfigDict
+import json
+from typing import Annotated
+
+from pydantic import field_validator
+from pydantic_settings import BaseSettings, NoDecode, SettingsConfigDict
 
 
 class Settings(BaseSettings):
@@ -28,7 +32,26 @@ class Settings(BaseSettings):
     recordings_dir: str = "data/recordings"
 
     admin_token: str = "change-me"
-    cors_origins: list[str] = ["http://localhost:5173"]
+    # Websites allowed to call this API from the browser. In .env / Render you can write
+    # either https://a.com,https://b.com  or  ["https://a.com", "https://b.com"].
+    cors_origins: Annotated[list[str], NoDecode] = [
+        "http://localhost:5173",
+        "https://hayat-aida.github.io",
+    ]
+
+    @field_validator("cors_origins", mode="before")
+    @classmethod
+    def _parse_origins(cls, v):
+        if isinstance(v, str):
+            v = v.strip().replace("\u201c", '"').replace("\u201d", '"')  # curly quotes from copy-paste
+            if v.startswith("["):
+                try:
+                    v = json.loads(v)
+                except json.JSONDecodeError:
+                    v = v.strip("[]").split(",")
+            else:
+                v = v.split(",")
+        return [o.strip().strip("\"'").rstrip("/") for o in v if o and o.strip().strip("\"'")]
 
 
 settings = Settings()

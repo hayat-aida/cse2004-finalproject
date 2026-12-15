@@ -1,6 +1,6 @@
 # Publishes the React website to GitHub Pages on every push to main.
-# The back end (FastAPI) runs on Render; the website calls it at the address in the
-# repository variable API_BASE_URL (Settings → Secrets and variables → Actions → Variables).
+# The back end (FastAPI) runs on Render; the website calls it at the address in
+# web/.env.production (VITE_API_BASE).
 name: Deploy website to GitHub Pages
 
 on:
@@ -34,7 +34,6 @@ jobs:
         run: npm run build
         working-directory: web
         env:
-          VITE_API_BASE: ${{ vars.API_BASE_URL }}
           VITE_BASE_PATH: /${{ github.event.repository.name }}/
       - uses: actions/upload-pages-artifact@v3
         with:
