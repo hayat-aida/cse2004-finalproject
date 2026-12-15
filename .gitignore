@@ -1,1 +1,8 @@
 .env
+data/recordings/
+__pycache__/
+*.pyc
+node_modules/
+web/dist/
+.DS_Store
+.venv/
