@@ -1,7 +1,8 @@
 // All calls to the FastAPI backend live here.
 // In development Vite forwards /api to http://localhost:8000 (see vite.config.js).
 // To call a different server, set VITE_API_BASE in web/.env.local.
-const BASE = import.meta.env.VITE_API_BASE ?? "/api";
+// On GitHub Pages this is the Render back end, e.g. https://your-app.onrender.com/api
+const BASE = (import.meta.env.VITE_API_BASE || "/api").replace(/\/$/, "");
 
 export const LANGS = [
   { code: "en", name: "English" },
