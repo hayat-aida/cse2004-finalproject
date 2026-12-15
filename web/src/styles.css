@@ -277,3 +277,36 @@ details[open] > summary::before { transform: rotate(90deg); }
   .gloss-row > :not(.remove) { grid-column: 1; }
   .gloss-row .remove { grid-column: 2; grid-row: 1; }
 }
+
+/* ---------- Record voices ---------- */
+.check { display: flex; gap: 12px; align-items: flex-start; cursor: pointer; font-size: 0.95rem; line-height: 1.5; }
+.check input { width: 18px; height: 18px; margin: 3px 0 0; flex: none; accent-color: var(--accent); padding: 0; }
+.consent { display: flex; flex-direction: column; gap: 12px; }
+.recorder-card { display: flex; flex-direction: column; gap: 20px; }
+.prompt { padding: 20px; border-radius: var(--radius); background: var(--surface-2); display: flex; flex-direction: column; gap: 4px; }
+.prompt-har { font: 600 1.6rem/1.4 var(--font-eth), var(--font); }
+.prompt-latin { color: var(--muted); font-size: 1.05rem; }
+.prompt-tr { color: var(--text); margin-top: 6px; }
+.prompt .link-btn { align-self: flex-start; margin-top: 8px; margin-left: -6px; }
+.recorder { display: flex; align-items: center; gap: 20px; }
+.record-btn {
+  width: 76px; height: 76px; border-radius: 50%; flex: none; cursor: pointer;
+  border: 3px solid var(--border); background: var(--surface); display: grid; place-items: center;
+  transition: border-color 0.15s, transform 0.1s;
+}
+.record-btn:hover:not(:disabled) { border-color: var(--danger); }
+.record-btn:active:not(:disabled) { transform: scale(0.96); }
+.record-btn:disabled { opacity: 0.45; cursor: not-allowed; }
+.record-dot { width: 30px; height: 30px; border-radius: 50%; background: var(--danger); transition: border-radius 0.15s, width 0.15s, height 0.15s; }
+.record-btn.on { border-color: var(--danger); animation: pulse 1.4s ease-out infinite; }
+.record-btn.on .record-dot { width: 24px; height: 24px; border-radius: 6px; }
+.recorder-info { display: flex; flex-direction: column; gap: 4px; flex: 1; min-width: 0; }
+.meter { height: 6px; border-radius: 999px; background: var(--surface-3); overflow: hidden; max-width: 280px; }
+.meter span { display: block; height: 100%; background: var(--accent); transform-origin: left; transition: transform 0.1s linear; }
+.take { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.take audio, .review-audio { width: 100%; max-width: 420px; height: 40px; }
+.about-you { border-top: 1px solid var(--border); padding-top: 16px; }
+.about-you > summary { font-weight: 500; font-size: 0.95rem; }
+.about-you .row { margin-top: 16px; }
+@media (prefers-reduced-motion: reduce) { .record-btn.on { animation: none; } }
+.icon-btn:disabled { opacity: 0.45; cursor: progress; }

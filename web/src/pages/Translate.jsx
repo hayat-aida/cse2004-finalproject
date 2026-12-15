@@ -1,6 +1,7 @@
-import { useState } from "react";
-import { LANGS, sendFeedback, translate } from "../api.js";
+import { useEffect, useState } from "react";
+import { LANGS, getHealth, sendFeedback, transcribe, translate } from "../api.js";
 import { SPEECH_LANG, useSpeech } from "../useSpeech.js";
+import { formatTime, useRecorder } from "../useRecorder.js";
 
 const MAX = 2000;
 
@@ -19,15 +20,47 @@ export default function Translate() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
 
+  // English / Amharic: the browser's own speech recognition, then translate right away.
   const speech = useSpeech({
     lang: SPEECH_LANG[src],
     onText: (t) => setText(t.slice(0, MAX)),
-    // English/Amharic: translate as soon as you stop talking.
-    // Harari: the recognizer is only approximate, so let the user check the text first.
-    onDone: (t) => {
-      if (src !== "har") run(t);
+    onDone: (t) => run(t),
+  });
+
+  // Harari: no browser understands it, so record the audio and let the backend transcribe it
+  // (with an Amharic speech model, the closest available). The user checks the text before translating.
+  const [transcribing, setTranscribing] = useState(false);
+  const [voiceMsg, setVoiceMsg] = useState({ text: "", error: false });
+  const harariMic = useRecorder({
+    maxSeconds: 30,
+    onStop: async (wav) => {
+      setTranscribing(true);
+      setVoiceMsg({ text: "", error: false });
+      try {
+        const r = await transcribe(wav);
+        setText((showGeez ? r.text : r.latin).slice(0, MAX));
+        setVoiceMsg({ text: r.note, error: false });
+      } catch (ex) {
+        setVoiceMsg({ text: ex.message, error: true });
+      } finally {
+        setTranscribing(false);
+      }
     },
   });
+  // Harari speech-to-text needs a 4 GB model, so it's off on the small online server.
+  const [serverHasSpeech, setServerHasSpeech] = useState(false);
+  useEffect(() => {
+    getHealth().then((h) => setServerHasSpeech(Boolean(h.speech_to_text))).catch(() => {});
+  }, []);
+
+  const useHarariMic = src === "har";
+  const micSupported = useHarariMic ? harariMic.supported && serverHasSpeech : speech.supported;
+  const micOn = useHarariMic ? harariMic.recording : speech.listening;
+  function toggleMic() {
+    setVoiceMsg({ text: "", error: false });
+    if (useHarariMic) (harariMic.recording ? harariMic.stop : harariMic.start)();
+    else (speech.listening ? speech.stop : speech.start)();
+  }
 
   function toggleGeez(on) {
     setShowGeez(on);
@@ -82,9 +115,16 @@ export default function Translate() {
         ? "Type Harari in Ge'ez or in English letters…"
         : "Type Harari in English letters, e.g. hamal";
 
-  let voiceNote = "";
-  if (speech.error) voiceNote = speech.error;
-  else if (speech.listening) voiceNote = src === "har" ? "Listening… (Harari uses the Amharic recognizer, so check the text before translating)" : "Listening… pause when you're done.";
+  let voiceNote = { text: "", error: false };
+  if (useHarariMic) {
+    if (harariMic.error) voiceNote = { text: harariMic.error, error: true };
+    else if (harariMic.recording)
+      voiceNote = { text: `Recording ${formatTime(harariMic.seconds)} — tap the mic again when you're done.`, error: false };
+    else if (transcribing)
+      voiceNote = { text: "Turning your speech into text… (the very first time, the speech model downloads, which can take several minutes)", error: false };
+    else voiceNote = voiceMsg;
+  } else if (speech.error) voiceNote = { text: speech.error, error: true };
+  else if (speech.listening) voiceNote = { text: "Listening… pause when you're done.", error: false };
 
   return (
     <section className="page">
@@ -122,16 +162,19 @@ export default function Translate() {
               placeholder={placeholder}
               aria-label="Text to translate"
             />
-            {voiceNote && <p className={`voice-note${speech.error ? " error" : ""}`} role="status">{voiceNote}</p>}
+            {voiceNote.text && (
+              <p className={`voice-note${voiceNote.error ? " error" : ""}`} role="status">{voiceNote.text}</p>
+            )}
             <div className="pane-foot">
-              {speech.supported && (
+              {micSupported && (
                 <button
                   type="button"
-                  className={`icon-btn mic${speech.listening ? " listening" : ""}`}
-                  onClick={speech.listening ? speech.stop : speech.start}
-                  aria-label={speech.listening ? "Stop listening" : "Speak"}
-                  aria-pressed={speech.listening}
-                  title={speech.listening ? "Stop listening" : "Speak"}
+                  className={`icon-btn mic${micOn ? " listening" : ""}`}
+                  onClick={toggleMic}
+                  disabled={transcribing}
+                  aria-label={micOn ? "Stop" : "Speak"}
+                  aria-pressed={micOn}
+                  title={micOn ? "Stop" : useHarariMic ? "Speak Harari" : "Speak"}
                 >
                   <MicIcon />
                 </button>

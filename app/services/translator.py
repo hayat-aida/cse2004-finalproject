@@ -60,18 +60,44 @@ def build_prompt(text: str, src: str, tgt: str, pairs, entries, romanized_input:
 
 
 def parse_llm_json(raw: str) -> dict:
-    raw = re.sub(r"^```(?:json)?|```$", "", raw.strip(), flags=re.M).strip()
-    try:
-        data = json.loads(raw)
-    except json.JSONDecodeError:
-        start, end = raw.find("{"), raw.rfind("}")
-        if start == -1 or end == -1:
-            return {"translation": raw, "confidence": "low", "notes": "Model returned non-JSON output."}
-        data = json.loads(raw[start : end + 1])
-    if data.get("confidence") not in ("low", "medium", "high"):
-        data["confidence"] = "low"
-    data.setdefault("notes", "")
-    return data
+    """Read the AI's JSON answer, tolerating code fences, extra text, nulls and lists."""
+    cleaned = re.sub(r"^```(?:json)?|```$", "", raw.strip(), flags=re.M).strip()
+    data = None
+    candidates = [cleaned]
+    if "{" in cleaned and "}" in cleaned:
+        candidates.append(cleaned[cleaned.find("{") : cleaned.rfind("}") + 1])
+    for c in candidates:
+        try:
+            data = json.loads(c)
+            break
+        except json.JSONDecodeError:
+            continue
+
+    if not isinstance(data, dict):
+        # Not valid JSON (e.g. cut off): try to rescue just the translation.
+        m = re.search(r'"translation"\s*:\s*"((?:[^"\\]|\\.)*)"', cleaned)
+        if m:
+            try:
+                text = json.loads(f'"{m.group(1)}"')
+            except json.JSONDecodeError:
+                text = m.group(1)
+        else:
+            text = cleaned
+        return {"translation": text.strip(), "confidence": "low", "notes": "The AI's answer wasn't in the expected format."}
+
+    def as_text(v):
+        if v is None:
+            return ""
+        if isinstance(v, list):
+            return " ".join(str(x) for x in v)
+        return str(v)
+
+    confidence = as_text(data.get("confidence")).strip().lower()
+    return {
+        "translation": as_text(data.get("translation")).strip(),
+        "confidence": confidence if confidence in ("low", "medium", "high") else "low",
+        "notes": as_text(data.get("notes")).strip(),
+    }
 
 
 class Translator:
@@ -80,18 +106,35 @@ class Translator:
         if settings.anthropic_api_key:
             from anthropic import Anthropic
 
-            self.client = Anthropic(api_key=settings.anthropic_api_key)
+            self.client = Anthropic(api_key=settings.anthropic_api_key, max_retries=3, timeout=60)
 
     def _llm(self, prompt: str) -> dict:
         if self.client is None:
             raise TranslatorUnavailable("ANTHROPIC_API_KEY is not set")
-        resp = self.client.messages.create(
-            model=settings.llm_model,
-            max_tokens=1024,
-            system=SYSTEM_PROMPT,
-            messages=[{"role": "user", "content": prompt}],
-        )
-        return parse_llm_json(resp.content[0].text)
+        import anthropic
+
+        try:
+            resp = self.client.messages.create(
+                model=settings.llm_model,
+                max_tokens=2048,
+                system=SYSTEM_PROMPT,
+                messages=[{"role": "user", "content": prompt}],
+            )
+        except anthropic.AuthenticationError:
+            raise TranslatorUnavailable("The Anthropic API key was rejected. Check ANTHROPIC_API_KEY in .env.")
+        except anthropic.NotFoundError:
+            raise TranslatorUnavailable(f"The AI model '{settings.llm_model}' wasn't found. Check LLM_MODEL in .env.")
+        except anthropic.RateLimitError:
+            raise TranslatorUnavailable("Too many requests to the AI right now. Wait a moment and try again.")
+        except anthropic.APIConnectionError:
+            raise TranslatorUnavailable("Couldn't reach the Anthropic API. Check your internet connection.")
+        except anthropic.APIStatusError as e:
+            raise TranslatorUnavailable(f"Anthropic API error {e.status_code}: {e.message}")
+        text = "".join(b.text for b in resp.content if getattr(b, "type", "") == "text")
+        result = parse_llm_json(text)
+        if not result["translation"]:
+            raise TranslatorUnavailable("The AI returned an empty translation. Please try again.")
+        return result
 
     def translate(self, db: Session, text: str, src: str, tgt: str) -> TranslateResponse:
         text = text.strip()

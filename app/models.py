@@ -3,7 +3,7 @@ import enum
 from datetime import datetime
 
 from pgvector.sqlalchemy import Vector
-from sqlalchemy import DateTime, ForeignKey, SmallInteger, String, Text, func
+from sqlalchemy import Boolean, DateTime, Float, ForeignKey, LargeBinary, SmallInteger, String, Text, func
 from sqlalchemy.dialects.postgresql import ENUM
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
@@ -95,3 +95,30 @@ class TranslationLog(Base):
     rating: Mapped[int | None] = mapped_column(SmallInteger)
     correction: Mapped[str | None] = mapped_column(Text)
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
+
+
+class Recording(Base):
+    """A voice clip of someone speaking Harari, for building the dataset (and, later, speech recognition)."""
+
+    __tablename__ = "recordings"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    kind: Mapped[str] = mapped_column(String(16))  # "sentence" (read a prompt) | "words" | "story"
+    prompt_pair_id: Mapped[int | None] = mapped_column(ForeignKey("sentence_pairs.id", ondelete="SET NULL"))
+    file_name: Mapped[str] = mapped_column(String(64))
+    # The WAV itself, stored in the database so it survives server restarts online.
+    # deferred: only loaded when someone plays it.
+    audio: Mapped[bytes | None] = mapped_column(LargeBinary, nullable=True, deferred=True)
+    duration_sec: Mapped[float] = mapped_column(Float)
+    transcript_har: Mapped[str | None] = mapped_column(Text)  # what was said, in Harari
+    translation: Mapped[str | None] = mapped_column(Text)
+    translation_lang: Mapped[str] = mapped_column(String(8), default="en")
+    speaker_name: Mapped[str | None] = mapped_column(String(120))
+    speaker_age: Mapped[str | None] = mapped_column(String(16))
+    speaker_gender: Mapped[str | None] = mapped_column(String(16))
+    speaker_region: Mapped[str | None] = mapped_column(String(120))
+    consent_open: Mapped[bool] = mapped_column(Boolean, default=False)  # may be shared in an open dataset
+    status: Mapped[Status] = mapped_column(status_enum, default=Status.pending)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
+
+    prompt: Mapped["SentencePair | None"] = relationship(lazy="joined")

@@ -102,3 +102,39 @@ class TranslateResponse(BaseModel):
     log_id: int
     examples: list[PairOut] = []
     lexicon: list[EntryOut] = []
+
+
+# ---------- Voice recordings ----------
+class RecordingOut(BaseModel):
+    model_config = ConfigDict(from_attributes=True)
+    id: int
+    kind: str
+    duration_sec: float
+    transcript_har: str | None
+    translation: str | None
+    translation_lang: str
+    speaker_name: str | None
+    speaker_age: str | None
+    speaker_gender: str | None
+    speaker_region: str | None
+    consent_open: bool
+    status: str
+    prompt: PairOut | None = None
+
+    @computed_field
+    @property
+    def transcript_latin(self) -> str | None:
+        return romanize(self.transcript_har) if self.transcript_har else None
+
+
+class RecordingReview(BaseModel):
+    status: Literal["approved", "rejected"]
+    transcript_har: str | None = Field(default=None, max_length=5000)
+    translation: str | None = Field(default=None, max_length=5000)
+    add_to_translator: bool = True  # also save transcript + translation as a sentence pair
+
+
+class TranscriptOut(BaseModel):
+    text: str
+    latin: str
+    note: str

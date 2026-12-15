@@ -6,4 +6,7 @@ pgvector>=0.3
 pydantic-settings>=2.4
 anthropic>=0.40
 sentence-transformers>=3.0
+python-multipart>=0.0.9
+scipy>=1.11
+numpy>=1.26
 pytest>=8.0

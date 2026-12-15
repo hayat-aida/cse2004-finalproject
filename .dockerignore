@@ -1,0 +1,11 @@
+.env
+.git
+.venv
+**/__pycache__
+**/*.pyc
+web/node_modules
+web/dist
+data
+tests
+.vscode
+.DS_Store

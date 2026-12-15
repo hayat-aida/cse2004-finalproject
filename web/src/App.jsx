@@ -2,12 +2,14 @@ import { useEffect, useState } from "react";
 import Translate from "./pages/Translate.jsx";
 import Contribute from "./pages/Contribute.jsx";
 import Review from "./pages/Review.jsx";
+import Record from "./pages/Record.jsx";
 
 // Simple page switching with the URL hash (#translate, #contribute, #review),
 // so no router library is needed.
 const PAGES = {
   translate: { label: "Translate", Component: Translate },
   contribute: { label: "Add sentences", Component: Contribute },
+  record: { label: "Record voices", Component: Record },
   review: { label: "Review", Component: Review },
 };
 
